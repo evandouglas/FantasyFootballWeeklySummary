@@ -1,0 +1,81 @@
+{
+  "league": "The Baird Minimum",
+  "season": 2026,
+  "week": 12,
+  "matchups": [
+    {"winner": "Brady's Brilliant Team", "winner_owner": "Brady", "winner_score": 108.74, "loser": "Bilbo Flagons", "loser_owner": "William", "loser_score": 103.22, "margin": 5.52},
+    {"winner": "Joe Buck Yourself", "winner_owner": "Riya", "winner_score": 108.9, "loser": "All Gas, No Brake", "loser_owner": "Zack", "loser_score": 82.62, "margin": 26.28},
+    {"winner": "Auto Draft All Stars", "winner_owner": "Sara", "winner_score": 115.4, "loser": "Jake's Supreme Team", "loser_owner": "Jake", "loser_score": 69.9, "margin": 45.5},
+    {"winner": "Chuba Chuba Choo Choo", "winner_owner": "Evan", "winner_score": 160.22, "loser": "Beth's Best Team", "loser_owner": "Beth", "loser_score": 109.34, "margin": 50.88},
+    {"winner": "Johnny Utah", "winner_owner": "Justin", "winner_score": 120.74, "loser": "Schrammel's Mammals", "loser_owner": "Carl", "loser_score": 107.8, "margin": 12.94},
+    {"winner": "Joe's Finest Team", "winner_owner": "Joe", "winner_score": 91.84, "loser": "You Underestimate My Bowers", "loser_owner": "Rob", "loser_score": 90.42, "margin": 1.42}
+  ],
+  "sorted_scores": [
+    {"rank": 1, "team": "Chuba Chuba Choo Choo", "owner": "Evan", "score": 160.22},
+    {"rank": 2, "team": "Johnny Utah", "owner": "Justin", "score": 120.74},
+    {"rank": 3, "team": "Auto Draft All Stars", "owner": "Sara", "score": 115.4},
+    {"rank": 4, "team": "Beth's Best Team", "owner": "Beth", "score": 109.34},
+    {"rank": 5, "team": "Joe Buck Yourself", "owner": "Riya", "score": 108.9},
+    {"rank": 6, "team": "Brady's Brilliant Team", "owner": "Brady", "score": 108.74},
+    {"rank": 7, "team": "Schrammel's Mammals", "owner": "Carl", "score": 107.8},
+    {"rank": 8, "team": "Bilbo Flagons", "owner": "William", "score": 103.22},
+    {"rank": 9, "team": "Joe's Finest Team", "owner": "Joe", "score": 91.84},
+    {"rank": 10, "team": "You Underestimate My Bowers", "owner": "Rob", "score": 90.42},
+    {"rank": 11, "team": "All Gas, No Brake", "owner": "Zack", "score": 82.62},
+    {"rank": 12, "team": "Jake's Supreme Team", "owner": "Jake", "score": 69.9}
+  ],
+  "superlatives": {
+    "biggest_blowout": {"winner": "Chuba Chuba Choo Choo", "loser": "Beth's Best Team", "margin": 50.88},
+    "closest_game": {"winner": "Joe's Finest Team", "loser": "You Underestimate My Bowers", "margin": 1.42},
+    "highest_score": {"team": "Chuba Chuba Choo Choo", "owner": "Evan", "score": 160.22},
+    "lowest_score": {"team": "Jake's Supreme Team", "owner": "Jake", "score": 69.9},
+    "player_of_the_week": {"player": "Jahmyr Gibbs", "pos": "RB", "team": "Joe Buck Yourself", "owner": "Riya", "points": 45.7},
+    "bench_warmer": {"team": "Chuba Chuba Choo Choo", "owner": "Evan", "player": "Rhamondre Stevenson", "points": 40.0, "bench_total": 105.32},
+    "most_accurate_lineup": {"team": "Auto Draft All Stars", "owner": "Sara", "accuracy_pct": 100.0, "actual": 115.4, "optimal": 115.4},
+    "most_accurate_lineup_2": {"team": "Johnny Utah", "owner": "Justin", "accuracy_pct": 100.0, "actual": 120.74, "optimal": 120.74},
+    "least_accurate_lineup": {"team": "Jake's Supreme Team", "owner": "Jake", "accuracy_pct": 56.5, "actual": 69.9, "optimal": 123.7}
+  },
+  "unlucky_loss": {"team": "Beth's Best Team", "owner": "Beth", "score": 109.34, "rank": 4, "note": "4th highest score in the league, still lost"},
+  "upset": null,
+  "waiver_pickups_this_week": "none scored 15+",
+  "trades": "none completed this week (transactions include only ROSTER/WAIVER/FREEAGENT moves)",
+  "streaks": {
+    "hot": [{"owner": "Brady", "team": "Brady's Brilliant Team", "streakLength": 5, "type": "WIN"}],
+    "cold": [{"owner": "Zack", "team": "All Gas, No Brake", "streakLength": 6, "type": "LOSS"}, {"owner": "Carl", "team": "Schrammel's Mammals", "streakLength": 3, "type": "LOSS"}]
+  },
+  "injuries": {
+    "merge_succeeded": true,
+    "thin_lineups": {
+      "Brady's Brilliant Team": ["Saquon Barkley - QUESTIONABLE"],
+      "All Gas, No Brake": ["Cam Skattebo - QUESTIONABLE"],
+      "Joe Buck Yourself": ["Justin Herbert - OUT", "Malik Washington - OUT"],
+      "Chuba Chuba Choo Choo": ["Christian Watson - QUESTIONABLE"],
+      "Beth's Best Team": ["DeVonta Smith - QUESTIONABLE"],
+      "Johnny Utah": ["Joe Burrow - QUESTIONABLE"],
+      "Schrammel's Mammals": ["Kyren Williams - QUESTIONABLE", "Colston Loveland - OUT", "Deshaun Watson - OUT"],
+      "Joe's Finest Team": ["Brenton Strange - QUESTIONABLE"]
+    }
+  },
+  "goose_eggs": [
+    {"player": "Justin Herbert", "pos": "QB", "points": 0.0, "team": "Joe Buck Yourself", "owner": "Riya"},
+    {"player": "Saquon Barkley", "pos": "RB", "points": 0.7, "team": "Brady's Brilliant Team", "owner": "Brady"},
+    {"player": "Courtland Sutton", "pos": "WR", "points": 0.9, "team": "All Gas, No Brake", "owner": "Zack"},
+    {"player": "Alvin Kamara", "pos": "RB", "points": 1.8, "team": "Bilbo Flagons", "owner": "William"},
+    {"player": "Darren Waller", "pos": "TE", "points": 1.9, "team": "You Underestimate My Bowers", "owner": "Rob"},
+    {"player": "Ja'Marr Chase", "pos": "WR", "points": 2.0, "team": "Joe's Finest Team", "owner": "Joe"}
+  ],
+  "defensive_disaster": {"player": "Buccaneers D/ST", "points": -4.0, "team": "Johnny Utah", "owner": "Justin"},
+  "primetime": {
+    "opener_event_id": "401873079",
+    "closer_event_id": "401873094",
+    "notes": [
+      "Evan's Christian Watson (14.5) and Matthew Golden (4.4) both played in the Thursday/Netflix opener (Packers at Rams)",
+      "Joe's Bucky Irving (28.7) and Brady's bench piece Jalen Coker (25.2) both played in Monday's closer (Panthers at Buccaneers)"
+    ]
+  },
+  "playoff_context": {
+    "week_of_regular_season": "12 of 14 (matchupPeriodCount not set in cached data; all weeks so far are playoffTierType NONE)",
+    "top_seed": {"team": "Chuba Chuba Choo Choo", "owner": "Evan", "seed": 1, "record": "9-3"},
+    "bottom_seed": {"team": "Jake's Supreme Team", "owner": "Jake", "seed": 12, "record": "4-8"}
+  }
+}
