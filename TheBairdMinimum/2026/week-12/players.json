@@ -1,0 +1,474 @@
+{
+  "week": 12,
+  "league": "The Baird Minimum",
+  "top_starters": [
+    {
+      "player": "Jahmyr Gibbs",
+      "pos": "RB",
+      "points": 45.7,
+      "team": "Joe Buck Yourself",
+      "owner": "Riya"
+    },
+    {
+      "player": "Chuba Hubbard",
+      "pos": "RB",
+      "points": 42.0,
+      "team": "Chuba Chuba Choo Choo",
+      "owner": "Evan"
+    },
+    {
+      "player": "DeVonta Smith",
+      "pos": "WR",
+      "points": 37.5,
+      "team": "Beth's Best Team",
+      "owner": "Beth"
+    },
+    {
+      "player": "Javonte Williams",
+      "pos": "RB",
+      "points": 31.8,
+      "team": "Bilbo Flagons",
+      "owner": "William"
+    },
+    {
+      "player": "Bucky Irving",
+      "pos": "RB",
+      "points": 28.7,
+      "team": "Joe's Finest Team",
+      "owner": "Joe"
+    },
+    {
+      "player": "Steelers D/ST",
+      "pos": "D/ST",
+      "points": 26.0,
+      "team": "Chuba Chuba Choo Choo",
+      "owner": "Evan"
+    },
+    {
+      "player": "D'Andre Swift",
+      "pos": "RB",
+      "points": 25.7,
+      "team": "Johnny Utah",
+      "owner": "Justin"
+    },
+    {
+      "player": "Dak Prescott",
+      "pos": "QB",
+      "points": 25.54,
+      "team": "Joe's Finest Team",
+      "owner": "Joe"
+    },
+    {
+      "player": "Bijan Robinson",
+      "pos": "RB",
+      "points": 25.3,
+      "team": "Johnny Utah",
+      "owner": "Justin"
+    },
+    {
+      "player": "C.J. Stroud",
+      "pos": "QB",
+      "points": 24.54,
+      "team": "Brady's Brilliant Team",
+      "owner": "Brady"
+    },
+    {
+      "player": "Rome Odunze",
+      "pos": "WR",
+      "points": 23.7,
+      "team": "Brady's Brilliant Team",
+      "owner": "Brady"
+    },
+    {
+      "player": "Malachi Fields",
+      "pos": "WR",
+      "points": 22.0,
+      "team": "Auto Draft All Stars",
+      "owner": "Sara"
+    },
+    {
+      "player": "Commanders D/ST",
+      "pos": "D/ST",
+      "points": 20.0,
+      "team": "Auto Draft All Stars",
+      "owner": "Sara"
+    },
+    {
+      "player": "Joe Burrow",
+      "pos": "QB",
+      "points": 19.14,
+      "team": "Johnny Utah",
+      "owner": "Justin"
+    },
+    {
+      "player": "James Cook III",
+      "pos": "RB",
+      "points": 19.0,
+      "team": "Chuba Chuba Choo Choo",
+      "owner": "Evan"
+    }
+  ],
+  "top_bench": [
+    {
+      "player": "Rhamondre Stevenson",
+      "pos": "RB",
+      "points": 40.0,
+      "team": "Chuba Chuba Choo Choo",
+      "owner": "Evan"
+    },
+    {
+      "player": "Jonathan Taylor",
+      "pos": "RB",
+      "points": 31.4,
+      "team": "Bilbo Flagons",
+      "owner": "William"
+    },
+    {
+      "player": "Blake Corum",
+      "pos": "RB",
+      "points": 27.5,
+      "team": "Jake's Supreme Team",
+      "owner": "Jake"
+    },
+    {
+      "player": "Caleb Williams",
+      "pos": "QB",
+      "points": 25.3,
+      "team": "Schrammel's Mammals",
+      "owner": "Carl"
+    },
+    {
+      "player": "Jalen Coker",
+      "pos": "WR",
+      "points": 25.2,
+      "team": "Brady's Brilliant Team",
+      "owner": "Brady"
+    },
+    {
+      "player": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "points": 23.3,
+      "team": "All Gas, No Brake",
+      "owner": "Zack"
+    },
+    {
+      "player": "Chris Rodriguez Jr.",
+      "pos": "RB",
+      "points": 21.8,
+      "team": "Joe Buck Yourself",
+      "owner": "Riya"
+    },
+    {
+      "player": "Zay Flowers",
+      "pos": "WR",
+      "points": 19.5,
+      "team": "Chuba Chuba Choo Choo",
+      "owner": "Evan"
+    },
+    {
+      "player": "Vikings D/ST",
+      "pos": "D/ST",
+      "points": 17.0,
+      "team": "Jake's Supreme Team",
+      "owner": "Jake"
+    },
+    {
+      "player": "Emeka Egbuka",
+      "pos": "WR",
+      "points": 16.9,
+      "team": "Brady's Brilliant Team",
+      "owner": "Brady"
+    }
+  ],
+  "goose_eggs": [
+    {
+      "player": "Saquon Barkley",
+      "pos": "RB",
+      "points": 0.7,
+      "team": "Brady's Brilliant Team",
+      "owner": "Brady"
+    },
+    {
+      "player": "Alvin Kamara",
+      "pos": "RB",
+      "points": 1.8,
+      "team": "Bilbo Flagons",
+      "owner": "William"
+    },
+    {
+      "player": "Courtland Sutton",
+      "pos": "WR",
+      "points": 0.9,
+      "team": "All Gas, No Brake",
+      "owner": "Zack"
+    },
+    {
+      "player": "Justin Herbert",
+      "pos": "QB",
+      "points": 0.0,
+      "team": "Joe Buck Yourself",
+      "owner": "Riya"
+    },
+    {
+      "player": "Colston Loveland",
+      "pos": "TE",
+      "points": -1.0,
+      "team": "Schrammel's Mammals",
+      "owner": "Carl"
+    },
+    {
+      "player": "Darren Waller",
+      "pos": "TE",
+      "points": 1.9,
+      "team": "You Underestimate My Bowers",
+      "owner": "Rob"
+    },
+    {
+      "player": "Ja'Marr Chase",
+      "pos": "WR",
+      "points": 2.0,
+      "team": "Joe's Finest Team",
+      "owner": "Joe"
+    }
+  ],
+  "defensive_disasters": [
+    {
+      "player": "Buccaneers D/ST",
+      "pos": "D/ST",
+      "points": -4.0,
+      "team": "Johnny Utah",
+      "owner": "Justin"
+    },
+    {
+      "player": "Colston Loveland",
+      "pos": "TE",
+      "points": -1.0,
+      "team": "Schrammel's Mammals",
+      "owner": "Carl"
+    }
+  ],
+  "bench_totals": {
+    "Brady": 94.3,
+    "William": 37.6,
+    "Zack": 36.9,
+    "Riya": 52.4,
+    "Sara": 12.6,
+    "Jake": 88.0,
+    "Evan": 105.32,
+    "Beth": 23.04,
+    "Justin": 20.26,
+    "Carl": 54.5,
+    "Rob": 30.56,
+    "Joe": 6.6
+  },
+  "injuries_merged": {
+    "12": [
+      [
+        "Josh Jacobs",
+        "OUT"
+      ],
+      [
+        "Antonio Williams",
+        "DOUBTFUL"
+      ]
+    ],
+    "3": [
+      [
+        "Jeremiyah Love",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Davante Adams",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Wan'Dale Robinson",
+        "INJURY_RESERVE"
+      ]
+    ],
+    "10": [
+      [
+        "Kimani Vidal",
+        "DOUBTFUL"
+      ]
+    ],
+    "1": [
+      [
+        "A.J. Brown",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Drake Maye",
+        "OUT"
+      ],
+      [
+        "Justin Herbert",
+        "OUT"
+      ],
+      [
+        "Malik Washington",
+        "OUT"
+      ]
+    ],
+    "6": [
+      [
+        "Puka Nacua",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Terry McLaurin",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Brock Purdy",
+        "OUT"
+      ],
+      [
+        "Jordan Addison",
+        "OUT"
+      ],
+      [
+        "Juwan Johnson",
+        "OUT"
+      ]
+    ],
+    "2": [
+      [
+        "Tee Higgins",
+        "OUT"
+      ]
+    ],
+    "14": [
+      [
+        "Romeo Doubs",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Brian Robinson Jr.",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Terrance Ferguson",
+        "INJURY_RESERVE"
+      ]
+    ],
+    "9": [
+      [
+        "Bhayshul Tuten",
+        "OUT"
+      ],
+      [
+        "Alec Pierce",
+        "INJURY_RESERVE"
+      ]
+    ],
+    "5": [
+      [
+        "Colston Loveland",
+        "OUT"
+      ],
+      [
+        "Denzel Boston",
+        "OUT"
+      ],
+      [
+        "Deshaun Watson",
+        "OUT"
+      ]
+    ],
+    "7": [
+      [
+        "Brock Bowers",
+        "OUT"
+      ],
+      [
+        "Parker Washington",
+        "OUT"
+      ],
+      [
+        "De'Zhaun Stribling",
+        "INJURY_RESERVE"
+      ]
+    ],
+    "13": [
+      [
+        "Lamar Jackson",
+        "INJURY_RESERVE"
+      ],
+      [
+        "TreVeyon Henderson",
+        "INJURY_RESERVE"
+      ],
+      [
+        "RJ Harvey",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Omar Cooper Jr.",
+        "OUT"
+      ]
+    ]
+  },
+  "thin_lineups": {
+    "12": [
+      [
+        "Saquon Barkley",
+        "QUESTIONABLE"
+      ]
+    ],
+    "10": [
+      [
+        "Cam Skattebo",
+        "QUESTIONABLE"
+      ]
+    ],
+    "1": [
+      [
+        "Justin Herbert",
+        "OUT"
+      ],
+      [
+        "Malik Washington",
+        "OUT"
+      ]
+    ],
+    "2": [
+      [
+        "Christian Watson",
+        "QUESTIONABLE"
+      ]
+    ],
+    "14": [
+      [
+        "DeVonta Smith",
+        "QUESTIONABLE"
+      ]
+    ],
+    "9": [
+      [
+        "Joe Burrow",
+        "QUESTIONABLE"
+      ]
+    ],
+    "5": [
+      [
+        "Kyren Williams",
+        "QUESTIONABLE"
+      ],
+      [
+        "Colston Loveland",
+        "OUT"
+      ],
+      [
+        "Deshaun Watson",
+        "OUT"
+      ]
+    ],
+    "13": [
+      [
+        "Brenton Strange",
+        "QUESTIONABLE"
+      ]
+    ]
+  }
+}

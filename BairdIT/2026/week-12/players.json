@@ -1,0 +1,509 @@
+{
+  "week": 12,
+  "league": "Baird IT",
+  "top_starters": [
+    {
+      "player": "Jahmyr Gibbs",
+      "pos": "RB",
+      "points": 45.7,
+      "team": "InstantRiyaPlay",
+      "owner": "Riya"
+    },
+    {
+      "player": "Chuba Hubbard",
+      "pos": "RB",
+      "points": 42.0,
+      "team": "InstantRiyaPlay",
+      "owner": "Riya"
+    },
+    {
+      "player": "DeVonta Smith",
+      "pos": "WR",
+      "points": 37.5,
+      "team": "The Ladd Fathers",
+      "owner": "Ryan"
+    },
+    {
+      "player": "Joe Milton",
+      "pos": "QB",
+      "points": 35.74,
+      "team": "The Maddy Efffect ",
+      "owner": "Madalyn"
+    },
+    {
+      "player": "Javonte Williams",
+      "pos": "RB",
+      "points": 31.8,
+      "team": "First and Freestyle",
+      "owner": "Mike"
+    },
+    {
+      "player": "Jonathan Taylor",
+      "pos": "RB",
+      "points": 31.4,
+      "team": "Hurricane Ditka",
+      "owner": "Nick"
+    },
+    {
+      "player": "Bucky Irving",
+      "pos": "RB",
+      "points": 28.7,
+      "team": "Packlog Bearslayers",
+      "owner": "jerome"
+    },
+    {
+      "player": "Dak Prescott",
+      "pos": "QB",
+      "points": 28.54,
+      "team": "Jackson\u2019s Jukes",
+      "owner": "Julianna"
+    },
+    {
+      "player": "C.J. Stroud",
+      "pos": "QB",
+      "points": 28.54,
+      "team": "Game of Throws",
+      "owner": "Demarion"
+    },
+    {
+      "player": "D'Andre Swift",
+      "pos": "RB",
+      "points": 25.7,
+      "team": "Jackson\u2019s Jukes",
+      "owner": "Julianna"
+    },
+    {
+      "player": "Carson Schwesinger",
+      "pos": "11",
+      "points": 25.5,
+      "team": "The Ladd Fathers",
+      "owner": "Ryan"
+    },
+    {
+      "player": "Bijan Robinson",
+      "pos": "RB",
+      "points": 25.3,
+      "team": "HOT BOYZ",
+      "owner": "Michael"
+    },
+    {
+      "player": "Bryce Young",
+      "pos": "QB",
+      "points": 24.16,
+      "team": "Green Egbukas and Hampton",
+      "owner": "Rob"
+    },
+    {
+      "player": "Rome Odunze",
+      "pos": "WR",
+      "points": 23.7,
+      "team": "DEFENSE DADDIES",
+      "owner": "Benjamin"
+    },
+    {
+      "player": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "points": 23.3,
+      "team": "Green Egbukas and Hampton",
+      "owner": "Rob"
+    }
+  ],
+  "top_bench": [
+    {
+      "player": "Rhamondre Stevenson",
+      "pos": "RB",
+      "points": 40.0,
+      "team": "InstantRiyaPlay",
+      "owner": "Riya"
+    },
+    {
+      "player": "Caleb Williams",
+      "pos": "QB",
+      "points": 29.3,
+      "team": "Game of Throws",
+      "owner": "Demarion"
+    },
+    {
+      "player": "Blake Corum",
+      "pos": "RB",
+      "points": 27.5,
+      "team": "First and Freestyle",
+      "owner": "Mike"
+    },
+    {
+      "player": "Cam Ward",
+      "pos": "QB",
+      "points": 26.42,
+      "team": "I am Kenough",
+      "owner": "Evan"
+    },
+    {
+      "player": "Jalen Coker",
+      "pos": "WR",
+      "points": 25.2,
+      "team": "Packlog Bearslayers",
+      "owner": "jerome"
+    },
+    {
+      "player": "Mac Jones",
+      "pos": "QB",
+      "points": 19.8,
+      "team": "Green Egbukas and Hampton",
+      "owner": "Rob"
+    },
+    {
+      "player": "Deshaun Watson",
+      "pos": "QB",
+      "points": 19.4,
+      "team": "First and Freestyle",
+      "owner": "Mike"
+    },
+    {
+      "player": "Omarion Hampton",
+      "pos": "RB",
+      "points": 18.9,
+      "team": "Green Egbukas and Hampton",
+      "owner": "Rob"
+    },
+    {
+      "player": "Carnell Tate",
+      "pos": "WR",
+      "points": 18.1,
+      "team": "HOT BOYZ",
+      "owner": "Michael"
+    },
+    {
+      "player": "Emeka Egbuka",
+      "pos": "WR",
+      "points": 16.9,
+      "team": "Green Egbukas and Hampton",
+      "owner": "Rob"
+    }
+  ],
+  "goose_eggs": [
+    {
+      "player": "Brock Purdy",
+      "pos": "QB",
+      "points": 0.0,
+      "team": "DEFENSE DADDIES",
+      "owner": "Benjamin"
+    },
+    {
+      "player": "Courtland Sutton",
+      "pos": "WR",
+      "points": 0.9,
+      "team": "DEFENSE DADDIES",
+      "owner": "Benjamin"
+    },
+    {
+      "player": "Saquon Barkley",
+      "pos": "RB",
+      "points": 0.7,
+      "team": "I am Kenough",
+      "owner": "Evan"
+    },
+    {
+      "player": "Justin Herbert",
+      "pos": "QB",
+      "points": 0.0,
+      "team": "InstantRiyaPlay",
+      "owner": "Riya"
+    },
+    {
+      "player": "Tee Higgins",
+      "pos": "WR",
+      "points": 0.0,
+      "team": "InstantRiyaPlay",
+      "owner": "Riya"
+    },
+    {
+      "player": "Josh Downs",
+      "pos": "WR",
+      "points": 1.8,
+      "team": "InstantRiyaPlay",
+      "owner": "Riya"
+    },
+    {
+      "player": "RJ Harvey",
+      "pos": "RB",
+      "points": 0.0,
+      "team": "HOT BOYZ",
+      "owner": "Michael"
+    },
+    {
+      "player": "Will Anderson Jr.",
+      "pos": "10",
+      "points": 0.0,
+      "team": "HOT BOYZ",
+      "owner": "Michael"
+    },
+    {
+      "player": "Colston Loveland",
+      "pos": "TE",
+      "points": -1.0,
+      "team": "Hurricane Ditka",
+      "owner": "Nick"
+    },
+    {
+      "player": "Josh Allen",
+      "pos": "QB",
+      "points": 1.54,
+      "team": "First and Freestyle",
+      "owner": "Mike"
+    },
+    {
+      "player": "Parker Washington",
+      "pos": "WR",
+      "points": 0.0,
+      "team": "First and Freestyle",
+      "owner": "Mike"
+    },
+    {
+      "player": "Ja'Marr Chase",
+      "pos": "WR",
+      "points": 2.0,
+      "team": "Packlog Bearslayers",
+      "owner": "jerome"
+    }
+  ],
+  "defensive_disasters": [
+    {
+      "player": "Colston Loveland",
+      "pos": "TE",
+      "points": -1.0,
+      "team": "Hurricane Ditka",
+      "owner": "Nick"
+    },
+    {
+      "player": "Bo Nix",
+      "pos": "QB",
+      "points": -0.54,
+      "team": "HOT BOYZ",
+      "owner": "Michael"
+    }
+  ],
+  "bench_totals": {
+    "Ryan": 34.2,
+    "Benjamin": 29.6,
+    "Madalyn": 12.5,
+    "Evan": 61.72,
+    "Riya": 72.2,
+    "Michael": 32.96,
+    "Rob": 57.2,
+    "Julianna": 10.9,
+    "Demarion": 54.4,
+    "Nick": 23.68,
+    "Mike": 61.4,
+    "jerome": 58.4
+  },
+  "injuries_merged": {
+    "1": [
+      [
+        "Lamar Jackson",
+        "INJURY_RESERVE"
+      ]
+    ],
+    "6": [
+      [
+        "Brock Purdy",
+        "OUT"
+      ]
+    ],
+    "4": [
+      [
+        "Brock Bowers",
+        "OUT"
+      ],
+      [
+        "Bhayshul Tuten",
+        "OUT"
+      ],
+      [
+        "Blake Cashman",
+        "OUT"
+      ],
+      [
+        "Antonio Williams",
+        "DOUBTFUL"
+      ]
+    ],
+    "8": [
+      [
+        "Jack Campbell",
+        "INJURY_RESERVE"
+      ]
+    ],
+    "2": [
+      [
+        "Justin Herbert",
+        "OUT"
+      ],
+      [
+        "Tee Higgins",
+        "OUT"
+      ]
+    ],
+    "13": [
+      [
+        "RJ Harvey",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Jake Ferguson",
+        "OUT"
+      ],
+      [
+        "Josh Jacobs",
+        "OUT"
+      ]
+    ],
+    "5": [
+      [
+        "Davante Adams",
+        "INJURY_RESERVE"
+      ]
+    ],
+    "9": [
+      [
+        "Jordan Addison",
+        "OUT"
+      ],
+      [
+        "Zack Baun",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Dontayvion Wicks",
+        "INJURY_RESERVE"
+      ]
+    ],
+    "3": [
+      [
+        "Tyjae Spears",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Malik Washington",
+        "OUT"
+      ]
+    ],
+    "12": [
+      [
+        "Puka Nacua",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Jeremiyah Love",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Colston Loveland",
+        "OUT"
+      ],
+      [
+        "Michael Wilson",
+        "INJURY_RESERVE"
+      ],
+      [
+        "Wan'Dale Robinson",
+        "INJURY_RESERVE"
+      ]
+    ],
+    "7": [
+      [
+        "Parker Washington",
+        "OUT"
+      ],
+      [
+        "Denzel Boston",
+        "OUT"
+      ],
+      [
+        "Deshaun Watson",
+        "OUT"
+      ]
+    ]
+  },
+  "thin_lineups": {
+    "1": [
+      [
+        "Kyren Williams",
+        "QUESTIONABLE"
+      ],
+      [
+        "DeVonta Smith",
+        "QUESTIONABLE"
+      ]
+    ],
+    "6": [
+      [
+        "Brock Purdy",
+        "OUT"
+      ]
+    ],
+    "8": [
+      [
+        "Joe Burrow",
+        "QUESTIONABLE"
+      ],
+      [
+        "Saquon Barkley",
+        "QUESTIONABLE"
+      ],
+      [
+        "Christian Watson",
+        "QUESTIONABLE"
+      ]
+    ],
+    "2": [
+      [
+        "Justin Herbert",
+        "OUT"
+      ],
+      [
+        "Tee Higgins",
+        "OUT"
+      ]
+    ],
+    "13": [
+      [
+        "Will Anderson Jr.",
+        "QUESTIONABLE"
+      ]
+    ],
+    "5": [
+      [
+        "David Bailey",
+        "QUESTIONABLE"
+      ]
+    ],
+    "3": [
+      [
+        "Malik Washington",
+        "OUT"
+      ]
+    ],
+    "12": [
+      [
+        "Colston Loveland",
+        "OUT"
+      ],
+      [
+        "Cam Skattebo",
+        "QUESTIONABLE"
+      ]
+    ],
+    "7": [
+      [
+        "Parker Washington",
+        "OUT"
+      ]
+    ],
+    "14": [
+      [
+        "Tyler Shough",
+        "QUESTIONABLE"
+      ]
+    ]
+  }
+}
