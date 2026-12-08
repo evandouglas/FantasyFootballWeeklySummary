@@ -1,0 +1,69 @@
+{
+  "league": "The Baird Minimum",
+  "season": 2026,
+  "week": 13,
+  "matchups": [
+    {"winner": "Brady's Brilliant Team", "winner_owner": "Brady", "winner_score": 112.12, "loser": "All Gas, No Brake", "loser_owner": "Zack", "loser_score": 70.66, "margin": 41.46},
+    {"winner": "Bilbo Flagons", "winner_owner": "William", "winner_score": 84.56, "loser": "Auto Draft All Stars", "loser_owner": "Sara", "loser_score": 58.1, "margin": 26.46},
+    {"winner": "Chuba Chuba Choo Choo", "winner_owner": "Evan", "winner_score": 111.12, "loser": "Joe Buck Yourself", "loser_owner": "Riya", "loser_score": 76.06, "margin": 35.06},
+    {"winner": "Jake's Supreme Team", "winner_owner": "Jake", "winner_score": 93.58, "loser": "Johnny Utah", "loser_owner": "Justin", "loser_score": 77.04, "margin": 16.54},
+    {"winner": "You Underestimate My Bowers", "winner_owner": "Rob", "winner_score": 84.4, "loser": "Beth's Best Team", "loser_owner": "Beth", "loser_score": 75.78, "margin": 8.62},
+    {"winner": "Schrammel's Mammals", "winner_owner": "Carl", "winner_score": 113.96, "loser": "Joe's Finest Team", "loser_owner": "Joe", "loser_score": 111.72, "margin": 2.24}
+  ],
+  "sorted_scores": [
+    {"team": "Schrammel's Mammals", "score": 113.96},
+    {"team": "Brady's Brilliant Team", "score": 112.12},
+    {"team": "Joe's Finest Team", "score": 111.72},
+    {"team": "Chuba Chuba Choo Choo", "score": 111.12},
+    {"team": "Jake's Supreme Team", "score": 93.58},
+    {"team": "Bilbo Flagons", "score": 84.56},
+    {"team": "You Underestimate My Bowers", "score": 84.4},
+    {"team": "Johnny Utah", "score": 77.04},
+    {"team": "Joe Buck Yourself", "score": 76.06},
+    {"team": "Beth's Best Team", "score": 75.78},
+    {"team": "All Gas, No Brake", "score": 70.66},
+    {"team": "Auto Draft All Stars", "score": 58.1}
+  ],
+  "biggest_blowout": {"winner": "Brady's Brilliant Team", "loser": "All Gas, No Brake", "margin": 41.46},
+  "closest_game": {"winner": "Schrammel's Mammals", "loser": "Joe's Finest Team", "margin": 2.24},
+  "highest_score": {"team": "Schrammel's Mammals", "score": 113.96},
+  "lowest_score": {"team": "Auto Draft All Stars", "score": 58.1},
+  "player_of_week": {"player": "Justin Jefferson", "pos": "WR", "nfl_team": "SEA", "team": "Jake's Supreme Team", "points": 34.4},
+  "bench_warmer": {"team": "Auto Draft All Stars", "player": "Brock Purdy", "points": 29.32},
+  "lineup_efficiency": {
+    "most_accurate": {"teamId": 3, "team": "Bilbo Flagons", "accuracy_pct": 100.0, "actual": 84.56, "optimal": 84.56},
+    "least_accurate": {"teamId": 11, "team": "Jake's Supreme Team", "accuracy_pct": 66.1, "actual": 93.58, "optimal": 141.5},
+    "all": {"1":{"actual_points":76.06,"optimal_points":92.46,"accuracy_pct":82.3},"2":{"actual_points":111.12,"optimal_points":111.42,"accuracy_pct":99.7},"3":{"actual_points":84.56,"optimal_points":84.56,"accuracy_pct":100.0},"5":{"actual_points":113.96,"optimal_points":119.36,"accuracy_pct":95.5},"6":{"actual_points":58.1,"optimal_points":89.42,"accuracy_pct":65.0},"7":{"actual_points":84.4,"optimal_points":106.42,"accuracy_pct":79.3},"9":{"actual_points":77.04,"optimal_points":88.8,"accuracy_pct":86.8},"10":{"actual_points":70.66,"optimal_points":72.16,"accuracy_pct":97.9},"11":{"actual_points":93.58,"optimal_points":141.5,"accuracy_pct":66.1},"12":{"actual_points":112.12,"optimal_points":143.42,"accuracy_pct":78.2},"13":{"actual_points":111.72,"optimal_points":119.62,"accuracy_pct":93.4},"14":{"actual_points":75.78,"optimal_points":110.38,"accuracy_pct":68.7}}
+  },
+  "unlucky_losses": [{"team": "Joe's Finest Team", "score": 111.72, "rank": 3}],
+  "upsets": [{"matchup_id": 76, "winner": "Jake's Supreme Team", "loser": "Johnny Utah"}],
+  "goose_eggs": [
+    {"player": "Chris Olave", "points": 1.4, "team": "All Gas, No Brake"},
+    {"player": "Alvin Kamara", "points": 1.0, "team": "Bilbo Flagons"},
+    {"player": "Jayden Daniels", "points": 0.4, "team": "Auto Draft All Stars"},
+    {"player": "Mike Gesicki", "points": 1.7, "team": "Auto Draft All Stars"},
+    {"player": "Kyren Williams", "points": 2.0, "team": "Schrammel's Mammals"}
+  ],
+  "most_bench_points": {"team": "Jake's Supreme Team", "total": 77.0},
+  "most_injuries": {"team": "Joe Buck Yourself", "count": 3},
+  "hot_streaks": [{"team": "Brady's Brilliant Team", "length": 6}, {"team": "Chuba Chuba Choo Choo", "length": 3}],
+  "cold_streaks": [{"team": "All Gas, No Brake", "length": 7}],
+  "pos_dominance": {
+    "QB": {"player": "Jordan Love", "team": "Bilbo Flagons", "points": 23.76},
+    "RB": {"player": "Zach Charbonnet", "team": "Brady's Brilliant Team", "points": 25.5},
+    "WR": {"player": "Justin Jefferson", "team": "Jake's Supreme Team", "points": 34.4},
+    "TE": {"player": "AJ Barner", "team": "Schrammel's Mammals", "points": 16.1}
+  },
+  "waiver_winners": [
+    {"player": "Cam Ward", "points": 26.1, "team": "Jake's Supreme Team"},
+    {"player": "AJ Barner", "points": 16.1, "team": "Schrammel's Mammals"}
+  ],
+  "trades": [],
+  "primetime": {
+    "opener_game": "Kansas City Chiefs at Los Angeles Rams",
+    "opener_note": "Kenneth Walker III (17.5) was the best of a quiet opener slate for All Gas, No Brake",
+    "closer_game": "Dallas Cowboys at Seattle Seahawks",
+    "closer_note": "Zach Charbonnet erupted for 25.5 in Monday's closer for Brady's Brilliant Team"
+  },
+  "standings_note": "Chuba Chuba Choo Choo (10-3) holds the #1 seed; Auto Draft All Stars (6-7) and Joe's Finest Team (6-7) are jockeying for the final playoff spots with weeks running out."
+}

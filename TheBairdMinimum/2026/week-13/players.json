@@ -1,0 +1,1793 @@
+[
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Jaxon Smith-Njigba",
+    "pos": 3,
+    "points": 4.2,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Kenneth Walker III",
+    "pos": 2,
+    "points": 17.5,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Chris Olave",
+    "pos": 3,
+    "points": 1.4,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Cam Skattebo",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "DJ Moore",
+    "pos": 3,
+    "points": 5.5,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Tucker Kraft",
+    "pos": 4,
+    "points": 2.7,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Courtland Sutton",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Aaron Jones Sr.",
+    "pos": 2,
+    "points": 15.8,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Trevor Lawrence",
+    "pos": 1,
+    "points": 10.56,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Quentin Johnston",
+    "pos": 3,
+    "points": 2.9000000000000004,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Matthew Stafford",
+    "pos": 1,
+    "points": 10.24,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Keon Coleman",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Kimani Vidal",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "DOUBTFUL"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Brandon McManus",
+    "pos": 5,
+    "points": 3.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "All Gas, No Brake",
+    "owner": "Zack",
+    "player": "Lions D/ST",
+    "pos": 16,
+    "points": 10.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Christian McCaffrey",
+    "pos": 2,
+    "points": 22.3,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Saquon Barkley",
+    "pos": 2,
+    "points": 23.3,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Tetairoa McMillan",
+    "pos": 3,
+    "points": 19.9,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Emeka Egbuka",
+    "pos": 3,
+    "points": 8.2,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Rome Odunze",
+    "pos": 3,
+    "points": 27.4,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Tony Pollard",
+    "pos": 2,
+    "points": 11.2,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "DK Metcalf",
+    "pos": 3,
+    "points": 7.9,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Josh Jacobs",
+    "pos": 2,
+    "points": 9.200000000000001,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Kyle Monangai",
+    "pos": 2,
+    "points": 7.3,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Jalen Coker",
+    "pos": 3,
+    "points": 1.5,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Zach Charbonnet",
+    "pos": 2,
+    "points": 25.5,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Rams D/ST",
+    "pos": 16,
+    "points": 4.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "C.J. Stroud",
+    "pos": 1,
+    "points": 11.82,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Chig Okonkwo",
+    "pos": 4,
+    "points": 2.2,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Chris Boswell",
+    "pos": 5,
+    "points": 7.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Giants D/ST",
+    "pos": 16,
+    "points": -1.0,
+    "bench": true,
+    "injuryStatus": null
+  },
+  {
+    "team": "Brady's Brilliant Team",
+    "owner": "Brady",
+    "player": "Antonio Williams",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "OUT"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Jonathan Taylor",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Jeremiyah Love",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Javonte Williams",
+    "pos": 2,
+    "points": 6.1000000000000005,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Davante Adams",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Kyler Murray",
+    "pos": 1,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Matt Gay",
+    "pos": 5,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Dallas Goedert",
+    "pos": 4,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Makai Lemon",
+    "pos": 3,
+    "points": 3.6,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Isaiah Likely",
+    "pos": 4,
+    "points": 15.2,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Jordan Love",
+    "pos": 1,
+    "points": 23.759999999999998,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Browns D/ST",
+    "pos": 16,
+    "points": 11.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Alvin Kamara",
+    "pos": 2,
+    "points": 1.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Travis Hunter",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Samaje Perine",
+    "pos": 2,
+    "points": 5.7,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Jerry Jeudy",
+    "pos": 3,
+    "points": 8.2,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Bilbo Flagons",
+    "owner": "William",
+    "player": "Drew Stevens",
+    "pos": 5,
+    "points": 10.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Puka Nacua",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Ashton Jeanty",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Garrett Wilson",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Quinshon Judkins",
+    "pos": 2,
+    "points": 9.4,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Terry McLaurin",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Jayden Daniels",
+    "pos": 1,
+    "points": 0.4,
+    "bench": false,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "George Kittle",
+    "pos": 4,
+    "points": 13.3,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Brock Purdy",
+    "pos": 1,
+    "points": 29.32,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Jordan Addison",
+    "pos": 3,
+    "points": 4.1,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Xavier Worthy",
+    "pos": 3,
+    "points": 7.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Chiefs D/ST",
+    "pos": 16,
+    "points": 8.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Malachi Fields",
+    "pos": 3,
+    "points": 3.4000000000000004,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Commanders D/ST",
+    "pos": 16,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": null
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Tyler Bass",
+    "pos": 5,
+    "points": 7.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Mike Gesicki",
+    "pos": 4,
+    "points": 1.7000000000000002,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Justice Hill",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Auto Draft All Stars",
+    "owner": "Sara",
+    "player": "Ameer Abdullah",
+    "pos": 2,
+    "points": 7.9,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Jahmyr Gibbs",
+    "pos": 2,
+    "points": 21.0,
+    "bench": false,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "A.J. Brown",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Trey McBride",
+    "pos": 4,
+    "points": 11.9,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Drake Maye",
+    "pos": 1,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "OUT"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Tyler Warren",
+    "pos": 4,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Mike Evans",
+    "pos": 3,
+    "points": 7.4,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Kenny Gainwell",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Stefon Diggs",
+    "pos": 3,
+    "points": 4.5,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Justin Herbert",
+    "pos": 1,
+    "points": 4.960000000000001,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Chris Rodriguez Jr.",
+    "pos": 2,
+    "points": 2.7,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Ravens D/ST",
+    "pos": 16,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": null
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Cooper Kupp",
+    "pos": 3,
+    "points": 1.7000000000000002,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Pat Freiermuth",
+    "pos": 4,
+    "points": 10.8,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Ollie Gordon II",
+    "pos": 2,
+    "points": 4.6000000000000005,
+    "bench": false,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Jakobi Meyers",
+    "pos": 3,
+    "points": 12.8,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Cameron Dicker",
+    "pos": 5,
+    "points": 15.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe Buck Yourself",
+    "owner": "Riya",
+    "player": "Chargers D/ST",
+    "pos": 16,
+    "points": 4.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "James Cook III",
+    "pos": 2,
+    "points": 13.3,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Derrick Henry",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Zay Flowers",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Tee Higgins",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Rhamondre Stevenson",
+    "pos": 2,
+    "points": 13.600000000000001,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Christian Watson",
+    "pos": 3,
+    "points": 18.3,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Sam LaPorta",
+    "pos": 4,
+    "points": 3.8000000000000003,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Chuba Hubbard",
+    "pos": 2,
+    "points": 11.200000000000001,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Matthew Golden",
+    "pos": 3,
+    "points": 22.6,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Jordan Mason",
+    "pos": 2,
+    "points": 11.5,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Jared Goff",
+    "pos": 1,
+    "points": 15.32,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Tyler Shough",
+    "pos": 1,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "OUT"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Jordyn Tyson",
+    "pos": 3,
+    "points": 4.800000000000001,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Marvin Harrison Jr.",
+    "pos": 3,
+    "points": 6.800000000000001,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Ka'imi Fairbairn",
+    "pos": 5,
+    "points": 3.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Steelers D/ST",
+    "pos": 16,
+    "points": 8.0,
+    "bench": true,
+    "injuryStatus": null
+  },
+  {
+    "team": "Chuba Chuba Choo Choo",
+    "owner": "Evan",
+    "player": "Packers D/ST",
+    "pos": 16,
+    "points": 10.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Justin Jefferson",
+    "pos": 3,
+    "points": 34.400000000000006,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Chase Brown",
+    "pos": 2,
+    "points": 8.3,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Breece Hall",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Ladd McConkey",
+    "pos": 3,
+    "points": 14.200000000000001,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Luther Burden III",
+    "pos": 3,
+    "points": 6.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Blake Corum",
+    "pos": 2,
+    "points": 12.000000000000002,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Dalton Kincaid",
+    "pos": 4,
+    "points": 12.100000000000001,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Tyler Allgeier",
+    "pos": 2,
+    "points": 21.3,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Braelon Allen",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Vikings D/ST",
+    "pos": 16,
+    "points": 6.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Texans D/ST",
+    "pos": 16,
+    "points": 4.0,
+    "bench": true,
+    "injuryStatus": null
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Emmett Johnson",
+    "pos": 2,
+    "points": 4.5,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Evan McPherson",
+    "pos": 5,
+    "points": 4.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Jacory Croskey-Merritt",
+    "pos": 2,
+    "points": 11.4,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Sam Darnold",
+    "pos": 1,
+    "points": 6.28,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Jake's Supreme Team",
+    "owner": "Jake",
+    "player": "Cam Ward",
+    "pos": 1,
+    "points": 26.1,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Bijan Robinson",
+    "pos": 2,
+    "points": 12.2,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Nico Collins",
+    "pos": 3,
+    "points": 3.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "George Pickens",
+    "pos": 3,
+    "points": 3.8000000000000003,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "D'Andre Swift",
+    "pos": 2,
+    "points": 3.5,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Bhayshul Tuten",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Joe Burrow",
+    "pos": 1,
+    "points": 10.24,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Kyle Pitts Sr.",
+    "pos": 4,
+    "points": 5.9,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Alec Pierce",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Patrick Mahomes",
+    "pos": 1,
+    "points": 13.2,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Khalil Shakir",
+    "pos": 3,
+    "points": 17.5,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "T.J. Hockenson",
+    "pos": 4,
+    "points": 8.8,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Rashod Bateman",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Kendre Miller",
+    "pos": 2,
+    "points": 1.8,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Jake Bates",
+    "pos": 5,
+    "points": 7.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Austin Ekeler",
+    "pos": 2,
+    "points": 4.2,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Buccaneers D/ST",
+    "pos": 16,
+    "points": 11.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "Johnny Utah",
+    "owner": "Justin",
+    "player": "Caleb Douglas",
+    "pos": 3,
+    "points": 9.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Josh Allen",
+    "pos": 1,
+    "points": 21.68,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "DeVonta Smith",
+    "pos": 3,
+    "points": 14.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Travis Etienne Jr.",
+    "pos": 2,
+    "points": 12.9,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Jameson Williams",
+    "pos": 3,
+    "points": 2.9000000000000004,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Harold Fannin Jr.",
+    "pos": 4,
+    "points": 8.600000000000001,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Travis Kelce",
+    "pos": 4,
+    "points": 4.9,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Rico Dowdle",
+    "pos": 2,
+    "points": -0.20000000000000007,
+    "bench": false,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Josh Downs",
+    "pos": 3,
+    "points": 12.6,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Brandon Aubrey",
+    "pos": 5,
+    "points": 4.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Romeo Doubs",
+    "pos": 3,
+    "points": 3.4000000000000004,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Brian Robinson Jr.",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Terrance Ferguson",
+    "pos": 4,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Woody Marks",
+    "pos": 2,
+    "points": 6.9,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Kirk Cousins",
+    "pos": 1,
+    "points": 21.68,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Keenan Allen",
+    "pos": 3,
+    "points": 19.4,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "Devin Singletary",
+    "pos": 2,
+    "points": 10.2,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Beth's Best Team",
+    "owner": "Beth",
+    "player": "49ers D/ST",
+    "pos": 16,
+    "points": 7.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Amon-Ra St. Brown",
+    "pos": 3,
+    "points": 9.100000000000001,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Brock Bowers",
+    "pos": 4,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Malik Nabers",
+    "pos": 3,
+    "points": 3.7,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Jaylen Waddle",
+    "pos": 3,
+    "points": 8.100000000000001,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "David Montgomery",
+    "pos": 2,
+    "points": 5.9,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Parker Washington",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Jaylen Warren",
+    "pos": 2,
+    "points": 10.200000000000001,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "KC Concepcion",
+    "pos": 3,
+    "points": 15.9,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "De'Zhaun Stribling",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Broncos D/ST",
+    "pos": 16,
+    "points": 10.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Jonah Coleman",
+    "pos": 2,
+    "points": 15.8,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Cam Little",
+    "pos": 5,
+    "points": 3.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "J.J. McCarthy",
+    "pos": 1,
+    "points": 14.02,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Joe Milton III",
+    "pos": 1,
+    "points": 9.8,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Hunter Henry",
+    "pos": 4,
+    "points": 10.3,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Josh Cameron",
+    "pos": 3,
+    "points": 2.5,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "You Underestimate My Bowers",
+    "owner": "Rob",
+    "player": "Jason Myers",
+    "pos": 5,
+    "points": 13.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "CeeDee Lamb",
+    "pos": 3,
+    "points": 18.4,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Omarion Hampton",
+    "pos": 2,
+    "points": 4.9,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Kyren Williams",
+    "pos": 2,
+    "points": 2.0,
+    "bench": false,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Colston Loveland",
+    "pos": 4,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "OUT"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Jadarian Price",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "OUT"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Carnell Tate",
+    "pos": 3,
+    "points": 27.7,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Caleb Williams",
+    "pos": 1,
+    "points": 21.16,
+    "bench": false,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Rachaad White",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Deebo Samuel Sr.",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Seahawks D/ST",
+    "pos": 16,
+    "points": 13.0,
+    "bench": true,
+    "injuryStatus": null
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Denzel Boston",
+    "pos": 3,
+    "points": 2.4000000000000004,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Adonai Mitchell",
+    "pos": 3,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "AJ Barner",
+    "pos": 4,
+    "points": 16.1,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Eagles D/ST",
+    "pos": 16,
+    "points": 8.0,
+    "bench": false,
+    "injuryStatus": null
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Dominic Zvada",
+    "pos": 5,
+    "points": 5.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Schrammel's Mammals",
+    "owner": "Carl",
+    "player": "Emanuel Wilson",
+    "pos": 2,
+    "points": 10.700000000000001,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Ja'Marr Chase",
+    "pos": 3,
+    "points": 23.2,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Drake London",
+    "pos": 3,
+    "points": 18.8,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Rashee Rice",
+    "pos": 3,
+    "points": 7.2,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Lamar Jackson",
+    "pos": 1,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Bucky Irving",
+    "pos": 2,
+    "points": 19.3,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "TreVeyon Henderson",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Dak Prescott",
+    "pos": 1,
+    "points": 7.82,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "RJ Harvey",
+    "pos": 2,
+    "points": 15.1,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Mark Andrews",
+    "pos": 4,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Kaelon Black",
+    "pos": 2,
+    "points": 3.6,
+    "bench": true,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Will Reichard",
+    "pos": 5,
+    "points": 13.0,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Brenton Strange",
+    "pos": 4,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Jaguars D/ST",
+    "pos": 16,
+    "points": 1.0,
+    "bench": true,
+    "injuryStatus": null
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Dylan Sampson",
+    "pos": 2,
+    "points": 9.6,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Cade Otton",
+    "pos": 4,
+    "points": 7.800000000000001,
+    "bench": false,
+    "injuryStatus": "ACTIVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Tyrone Tracy Jr.",
+    "pos": 2,
+    "points": 0.0,
+    "bench": true,
+    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+    "team": "Joe's Finest Team",
+    "owner": "Joe",
+    "player": "Bills D/ST",
+    "pos": 16,
+    "points": 5.0,
+    "bench": false,
+    "injuryStatus": null
+  }
+]
