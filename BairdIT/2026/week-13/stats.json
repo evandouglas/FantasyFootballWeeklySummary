@@ -1,0 +1,68 @@
+{
+  "league": "Baird IT",
+  "season": 2026,
+  "week": 13,
+  "matchups": [
+    {"winner": "I am Kenough", "winner_owner": "Evan", "winner_score": 109.04, "loser": "The Ladd Fathers", "loser_owner": "Ryan", "loser_score": 104.28, "margin": 4.76},
+    {"winner": "DEFENSE DADDIES", "winner_owner": "Benjamin", "winner_score": 131.82, "loser": "The Maddy Efffect", "loser_owner": "Madalyn", "loser_score": 87.0, "margin": 44.82},
+    {"winner": "InstantRiyaPlay", "winner_owner": "Riya", "winner_score": 87.26, "loser": "Green Egbukas and Hampton", "loser_owner": "Rob", "loser_score": 77.42, "margin": 9.84},
+    {"winner": "Jackson's Jukes", "winner_owner": "Julianna", "winner_score": 84.96, "loser": "HOT BOYZ", "loser_owner": "Michael", "loser_score": 80.68, "margin": 4.28},
+    {"winner": "Packlog Bearslayers", "winner_owner": "jerome", "winner_score": 110.96, "loser": "Game of Throws", "loser_owner": "Demarion", "loser_score": 27.82, "margin": 83.14},
+    {"winner": "Hurricane Ditka", "winner_owner": "Nick", "winner_score": 115.5, "loser": "First and Freestyle", "loser_owner": "Mike", "loser_score": 66.16, "margin": 49.34}
+  ],
+  "sorted_scores": [
+    {"team": "DEFENSE DADDIES", "score": 131.82},
+    {"team": "Hurricane Ditka", "score": 115.5},
+    {"team": "Packlog Bearslayers", "score": 110.96},
+    {"team": "I am Kenough", "score": 109.04},
+    {"team": "The Ladd Fathers", "score": 104.28},
+    {"team": "InstantRiyaPlay", "score": 87.26},
+    {"team": "The Maddy Efffect", "score": 87.0},
+    {"team": "Jackson's Jukes", "score": 84.96},
+    {"team": "HOT BOYZ", "score": 80.68},
+    {"team": "Green Egbukas and Hampton", "score": 77.42},
+    {"team": "First and Freestyle", "score": 66.16},
+    {"team": "Game of Throws", "score": 27.82}
+  ],
+  "biggest_blowout": {"winner": "Packlog Bearslayers", "loser": "Game of Throws", "margin": 83.14},
+  "closest_game": {"winner": "Jackson's Jukes", "loser": "HOT BOYZ", "margin": 4.28},
+  "highest_score": {"team": "DEFENSE DADDIES", "score": 131.82},
+  "lowest_score": {"team": "Game of Throws", "score": 27.82},
+  "player_of_week": {"player": "Brock Purdy", "pos": "QB", "nfl_team": "SF", "team": "DEFENSE DADDIES", "points": 37.32},
+  "bench_warmer": {"team": "I am Kenough", "player": "Cam Ward", "points": 30.1},
+  "lineup_efficiency": {
+    "most_accurate": {"teamId": 4, "team": "The Maddy Efffect", "accuracy_pct": 90.0, "actual": 87.0, "optimal": 96.7},
+    "least_accurate": {"teamId": 3, "team": "Game of Throws", "accuracy_pct": 35.3, "actual": 27.82, "optimal": 78.78},
+    "all": {"1":{"actual_points":104.28,"optimal_points":121.58,"accuracy_pct":85.8},"2":{"actual_points":87.26,"optimal_points":104.26,"accuracy_pct":83.7},"3":{"actual_points":27.82,"optimal_points":78.78,"accuracy_pct":35.3},"4":{"actual_points":87.0,"optimal_points":96.7,"accuracy_pct":90.0},"5":{"actual_points":77.42,"optimal_points":88.12,"accuracy_pct":87.9},"6":{"actual_points":131.82,"optimal_points":147.32,"accuracy_pct":89.5},"7":{"actual_points":66.16,"optimal_points":83.06,"accuracy_pct":79.7},"8":{"actual_points":109.04,"optimal_points":133.6,"accuracy_pct":81.6},"9":{"actual_points":84.96,"optimal_points":93.46,"accuracy_pct":90.9},"12":{"actual_points":115.5,"optimal_points":130.2,"accuracy_pct":88.7},"13":{"actual_points":80.68,"optimal_points":141.6,"accuracy_pct":57.0},"14":{"actual_points":110.96,"optimal_points":121.66,"accuracy_pct":91.2}}
+  },
+  "unlucky_losses": [{"team": "Green Egbukas and Hampton", "score": 77.42, "rank": 10}],
+  "upsets": [],
+  "goose_eggs_notable": [
+    {"player": "Geno Smith", "points": 0.0, "team": "Game of Throws"},
+    {"player": "Roquan Smith", "points": 0.0, "team": "Game of Throws"},
+    {"player": "Zay Flowers", "points": 0.0, "team": "Game of Throws"},
+    {"player": "Malik Washington", "points": 0.0, "team": "Game of Throws"},
+    {"player": "Jadarian Price", "points": 0.0, "team": "Game of Throws"},
+    {"player": "Michael Penix Jr.", "points": 0.0, "team": "HOT BOYZ"},
+    {"player": "Mark Andrews", "points": 0.0, "team": "HOT BOYZ"}
+  ],
+  "bench_outscore_starters": ["Game of Throws", "HOT BOYZ"],
+  "most_bench_points": {"team": "HOT BOYZ", "total": 87.82},
+  "most_injuries": {"team": "Game of Throws", "count": 3},
+  "hot_streaks": [{"team": "Packlog Bearslayers", "length": 5}, {"team": "InstantRiyaPlay", "length": 3}],
+  "cold_streaks": [{"team": "HOT BOYZ", "length": 6}, {"team": "Game of Throws", "length": 3}],
+  "pos_dominance": {
+    "QB": {"player": "Brock Purdy", "team": "DEFENSE DADDIES", "points": 37.32},
+    "RB": {"player": "Zach Charbonnet", "team": "Hurricane Ditka", "points": 25.5},
+    "WR": {"player": "Justin Jefferson", "team": "The Ladd Fathers", "points": 35.4},
+    "TE": {"player": "Isaiah Likely", "team": "First and Freestyle", "points": 19.2}
+  },
+  "trades": [],
+  "primetime": {
+    "opener_game": "Kansas City Chiefs at Los Angeles Rams",
+    "opener_note": "Kenneth Walker III (17.5) led a quiet opener for I am Kenough",
+    "closer_game": "Dallas Cowboys at Seattle Seahawks",
+    "closer_note": "Zach Charbonnet's 25.5-point Monday-night closer powered Hurricane Ditka's win"
+  },
+  "standings_note": "Jackson's Jukes (12-1) and Packlog Bearslayers (11-2) have the top two seeds locked up; Game of Throws (1-12) and HOT BOYZ (2-11) are playing out the string."
+}
