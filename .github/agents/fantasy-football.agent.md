@@ -156,14 +156,28 @@ Use these when relevant — don't force a stat that isn't actually there this we
 - Eliminated: "At 3-10, {name} is officially eliminated from playoff contention. There's always next year! 🏳️"
 - Playoffs: "Championship semifinal showdown: #1 seed vs #4 seed. Winner moves to the finals! 🏆"
 
-**Include in "Vibes Check" section** when playoffs are approaching or active. Keep it brief (1-2 sentences max).
+**Bracket Round Naming (playoff weeks only):** Give each bracket a human round name instead of a bare week number, derived from how many matchups share that `playoffTierType` this week — not a hardcoded week-to-round table, since bracket size and byes vary by league:
+- 1 matchup sharing a `playoffTierType` → **Final**
+- 2 matchups → **Semifinals**
+- 4 matchups → **Quarterfinals**
+- Any other count → **Playoffs** (generic fallback)
+
+Apply this separately per bracket — a single week can have a Championship Semifinal and a Toilet Bowl Final happening simultaneously in different matchups.
+
+**Making Playoff Weeks Look Different:** Once `week > settings.scheduleSettings.matchupPeriodCount`, dress up the recap so it's unmistakably a playoff week instead of looking like any other Tuesday — see the Output Format template below for exactly where each piece goes:
+- **Title:** append the winners-bracket round name (the headline bracket) after the league name, e.g. `Championship Semifinals`. For the true winners-bracket Final (1 matchup, `playoffTierType == "WINNERS_BRACKET"`), go bigger with a crown and all-caps.
+- **The Damage table:** add a `Bracket` column (omit it entirely in non-playoff weeks) tagging every row: 🏆 Championship, 🚽 Toilet Bowl, or 🎖️ 3rd Place (any other consolation-style `playoffTierType`), paired with that bracket's round name (e.g. "🏆 Championship Semifinal", "🚽 Toilet Bowl Final").
+- **Shoutouts:** always call out the Championship bracket matchup(s) and the Toilet Bowl matchup(s) separately by round name — never optional during playoff weeks, same as the Lineup Efficiency awards.
+- **Closing flourish:** crown the winners-bracket Final winner, and give the Toilet Bowl Final loser a tongue-in-cheek "wooden spoon" send-off. Keep both PG-13 and good-natured, never mean.
+
+**Include in "Vibes Check" section** when playoffs are approaching but haven't started yet (weeks 9-14: seeding, bubble, clinched, eliminated commentary). Once playoffs are underway, the title/table/Shoutouts/closing flair above carries the playoff storyline — Vibes Check goes back to being a short, normal look-ahead paragraph.
 
 ## Output Format
 
-Deliver a single Markdown block ready to paste into a Microsoft Teams post. Structure:
+Deliver a single Markdown block ready to paste into a Microsoft Teams post. Structure (the bracket tag in the title, the `Bracket` column, and the championship/Toilet Bowl closing lines below only apply during playoff weeks — see Bracket Round Naming above; omit all three in a normal regular-season week):
 
 ```markdown
-# 🏈 Week {N} Recap — {League Name}
+# 🏈 Week {N} Recap — {League Name}{ — {Bracket Round Name}, e.g. " — Championship Semifinals", or " — 👑 LEAGUE CHAMPIONSHIP 👑" for the Final; omit during regular season}
 
 _{Casual, funny one-liner capturing the week's biggest story or most absurd moment}_
 
@@ -175,9 +189,9 @@ _{Casual, funny one-liner capturing the week's biggest story or most absurd mome
 
 ## 📊 The Damage
 
-| Winner | Score | | Loser | Score | Margin |
-|---|---|---|---|---|---|
-| Team A | 142.6 | 🆚 | Team B | 98.1 | +44.5 |
+| Winner | Score | | Loser | Score | Margin | {Bracket column header, playoff weeks only} |
+|---|---|---|---|---|---|---|
+| Team A | 142.6 | 🆚 | Team B | 98.1 | +44.5 | {🏆 Championship Semifinal / 🚽 Toilet Bowl Final / omit column outside playoffs} |
 | ... |
 
 ## 🏆 Superlatives
@@ -193,7 +207,7 @@ _{Casual, funny one-liner capturing the week's biggest story or most absurd mome
 
 ## 📣 Shoutouts
 
-{Bullet points highlighting notable storylines — no fixed count, include every verified storyline that adds real value, but never repeat the same underlying fact (same team/stat) across bullets just to fill space. ALWAYS mention trades if any happened this week, naming both teams involved by resolving their `teamId`s (encourages trading culture). Then prioritize: win/loss streaks (3+ games), streak breakers (beating a juggernaut or snapping a long losing streak), first wins after 4+ losses, unlucky losses (high scorers who lost), waiver wire winners (only if the pickup had a huge game, like 20+ pts), repeat offenders (lowest scorer multiple weeks). Keep each bullet ≤ 2 sentences. Only reference positions/slots this league actually rosters (see Roster Reality Check).}
+{Bullet points highlighting notable storylines — no fixed count, include every verified storyline that adds real value, but never repeat the same underlying fact (same team/stat) across bullets just to fill space. During playoff weeks, always lead with a bullet naming the Championship bracket matchup(s) and a separate bullet naming the Toilet Bowl matchup(s), each tagged with its round name from Bracket Round Naming above — these are never optional in a playoff week. ALWAYS mention trades if any happened this week, naming both teams involved by resolving their `teamId`s (encourages trading culture). Then prioritize: win/loss streaks (3+ games), streak breakers (beating a juggernaut or snapping a long losing streak), first wins after 4+ losses, unlucky losses (high scorers who lost), waiver wire winners (only if the pickup had a huge game, like 20+ pts), repeat offenders (lowest scorer multiple weeks). Keep each bullet ≤ 2 sentences. Only reference positions/slots this league actually rosters (see Roster Reality Check).}
 
 ## 🎤 Hot Takes
 
@@ -202,6 +216,10 @@ _{Casual, funny one-liner capturing the week's biggest story or most absurd mome
 ## 📈 Vibes Check
 
 {One short paragraph: who's rising, who's fading, one prediction for next week, and a reminder about upcoming games. Keep it conversational and playful.}
+
+{Only for the winners-bracket Final: 👑 {owner first name}'s {team name} are your {season} {League Name} champions! 👑 {one-line victory lap}}
+
+{Only for the Toilet Bowl Final: 🚽 {owner first name} takes home the Toilet Bowl trophy — {one-line good-natured ribbing, not mean}}
 
 Good luck in Week {N+1}, everyone! Don't be like {name who made a bad decision} — set your lineups!
 

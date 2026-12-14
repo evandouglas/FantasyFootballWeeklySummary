@@ -2,8 +2,6 @@
 name: Weekly Fantasy Football Recaps
 description: Fetch ESPN results and create reviewed weekly recaps for every configured league
 on:
-  schedule:
-    - cron: "0 14 * * 2"
   workflow_dispatch:
     inputs:
       week:
@@ -86,7 +84,9 @@ mcp-scripts:
           "User-Agent": "FantasyFootballWeeklySummary/1.0",
       }
       base = "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{season}/segments/0/leagues/{league}"
-      views = ["mMatchupScore", "mTeam", "mBoxscore", "mTransactions2"]
+      # mSettings brings in settings.scheduleSettings.matchupPeriodCount + rosterSettings,
+      # needed to auto-detect when the regular season ends and playoffs begin
+      views = ["mMatchupScore", "mTeam", "mBoxscore", "mTransactions2", "mSettings"]
       week_override = inputs.get("week_override")
       season_override = inputs.get("season_override")
 
