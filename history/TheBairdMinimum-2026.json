@@ -541,6 +541,51 @@
         "team": "Jake's Supreme Team",
         "score": 69.9
       }
+    },
+    {
+      "week": 14,
+      "matchups": [
+        {
+          "winner": "Brady's Brilliant Team",
+          "winner_score": 90.66,
+          "loser": "Auto Draft All Stars",
+          "loser_score": 73.98
+        },
+        {
+          "winner": "Chuba Chuba Choo Choo",
+          "winner_score": 158.64,
+          "loser": "All Gas, No Brake",
+          "loser_score": 127.3
+        },
+        {
+          "winner": "Johnny Utah",
+          "winner_score": 100.58,
+          "loser": "Bilbo Flagons",
+          "loser_score": 95.18
+        },
+        {
+          "winner": "You Underestimate My Bowers",
+          "winner_score": 89.2,
+          "loser": "Joe Buck Yourself",
+          "loser_score": 82.88
+        },
+        {
+          "winner": "Jake's Supreme Team",
+          "winner_score": 114.94,
+          "loser": "Joe's Finest Team",
+          "loser_score": 102.34
+        },
+        {
+          "winner": "Beth's Best Team",
+          "winner_score": 135.04,
+          "loser": "Schrammel's Mammals",
+          "loser_score": 102.88
+        }
+      ],
+      "lowest_scorer": {
+        "team": "Auto Draft All Stars",
+        "score": 73.98
+      }
     }
   ]
 }

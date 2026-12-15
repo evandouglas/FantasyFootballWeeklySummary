@@ -541,6 +541,51 @@
         "team": "HOT BOYZ",
         "score": 73.94
       }
+    },
+    {
+      "week": 14,
+      "matchups": [
+        {
+          "winner": "The Ladd Fathers",
+          "winner_score": 95.64,
+          "loser": "The Maddy Efffect ",
+          "loser_score": 92.12
+        },
+        {
+          "winner": "I am Kenough",
+          "winner_score": 109.5,
+          "loser": "DEFENSE DADDIES",
+          "loser_score": 100.08
+        },
+        {
+          "winner": "InstantRiyaPlay",
+          "winner_score": 171.1,
+          "loser": "Jackson\u2019s Jukes",
+          "loser_score": 117.54
+        },
+        {
+          "winner": "Green Egbukas and Hampton",
+          "winner_score": 155.42,
+          "loser": "HOT BOYZ",
+          "loser_score": 62.54
+        },
+        {
+          "winner": "First and Freestyle",
+          "winner_score": 170.4,
+          "loser": "Game of Throws",
+          "loser_score": 87.0
+        },
+        {
+          "winner": "Hurricane Ditka",
+          "winner_score": 134.88,
+          "loser": "Packlog Bearslayers",
+          "loser_score": 120.28
+        }
+      ],
+      "lowest_scorer": {
+        "team": "HOT BOYZ",
+        "score": 62.54
+      }
     }
   ]
 }
