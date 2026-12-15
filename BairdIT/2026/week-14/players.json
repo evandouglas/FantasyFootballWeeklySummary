@@ -1,0 +1,41 @@
+{
+  "league": "Baird IT",
+  "season": 2026,
+  "week": 14,
+  "topStarters": [
+    {"player": "Josh Allen", "pos": "QB", "nflTeam": "BUF", "points": 42.14, "team": "First and Freestyle"},
+    {"player": "Sam Darnold", "pos": "QB", "nflTeam": "SEA", "points": 39.36, "team": "First and Freestyle"},
+    {"player": "Jaxon Smith-Njigba", "pos": "WR", "nflTeam": "SEA", "points": 38.6, "team": "Green Egbukas and Hampton"},
+    {"player": "Chuba Hubbard", "pos": "RB", "nflTeam": "CAR", "points": 38.5, "team": "InstantRiyaPlay"},
+    {"player": "Justin Herbert", "pos": "QB", "nflTeam": "LAC", "points": 37.58, "team": "InstantRiyaPlay"}
+  ],
+  "lowestStarters": [
+    {"player": "AJ Barner", "pos": "TE", "points": 1.5, "team": "Hurricane Ditka"},
+    {"player": "Corey Kiner", "pos": "RB", "points": 1.1, "team": "Packlog Bearslayers"},
+    {"player": "Joe Milton III", "pos": "QB", "points": 0.96, "team": "The Maddy Efffect"},
+    {"player": "Mark Andrews", "pos": "TE", "points": 0.9, "team": "HOT BOYZ"},
+    {"player": "Michael Penix Jr.", "pos": "QB", "points": 0.0, "team": "HOT BOYZ", "injuryStatus": "INJURY_RESERVE"},
+    {"player": "George Pickens", "pos": "WR", "points": 0.0, "team": "HOT BOYZ"},
+    {"player": "DeVonta Smith", "pos": "WR", "points": 0.0, "team": "The Ladd Fathers"}
+  ],
+  "benchStandouts": [
+    {"team": "Green Egbukas and Hampton", "player": "Anthony Richardson Sr.", "points": 32.5},
+    {"team": "I am Kenough", "player": "Cam Ward", "points": 25.54},
+    {"team": "HOT BOYZ", "player": "Carnell Tate", "points": 20.2},
+    {"team": "Game of Throws", "player": "Caleb Williams", "points": 19.88}
+  ],
+  "benchPointsByTeam": [
+    {"team": "HOT BOYZ", "benchPoints": 63.56},
+    {"team": "Green Egbukas and Hampton", "benchPoints": 69.3},
+    {"team": "I am Kenough", "benchPoints": 55.54},
+    {"team": "Game of Throws", "benchPoints": 52.08},
+    {"team": "Packlog Bearslayers", "benchPoints": 49.4},
+    {"team": "The Maddy Efffect", "benchPoints": 48.0},
+    {"team": "Jackson's Jukes", "benchPoints": 26.5},
+    {"team": "Hurricane Ditka", "benchPoints": 23.64},
+    {"team": "The Ladd Fathers", "benchPoints": 19.8},
+    {"team": "DEFENSE DADDIES", "benchPoints": 18.8},
+    {"team": "First and Freestyle", "benchPoints": 9.2},
+    {"team": "InstantRiyaPlay", "benchPoints": 9.6}
+  ]
+}

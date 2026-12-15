@@ -1,0 +1,41 @@
+{
+  "league": "The Baird Minimum",
+  "season": 2026,
+  "week": 14,
+  "topStarters": [
+    {"player": "Jaxon Smith-Njigba", "pos": "WR", "nflTeam": "SEA", "points": 38.6, "team": "All Gas, No Brake"},
+    {"player": "Chuba Hubbard", "pos": "RB", "nflTeam": "CAR", "points": 38.5, "team": "Chuba Chuba Choo Choo"},
+    {"player": "Josh Allen", "pos": "QB", "nflTeam": "BUF", "points": 35.14, "team": "Beth's Best Team"},
+    {"player": "Justin Herbert", "pos": "QB", "nflTeam": "LAC", "points": 32.58, "team": "Joe Buck Yourself"},
+    {"player": "Jordan Love", "pos": "QB", "nflTeam": "GB", "points": 29.28, "team": "Bilbo Flagons"}
+  ],
+  "lowestStarters": [
+    {"player": "Giants D/ST", "nflTeam": "NYG", "points": -2.0, "team": "Brady's Brilliant Team"},
+    {"player": "Bears D/ST", "nflTeam": "CHI", "points": -1.0, "team": "You Underestimate My Bowers"},
+    {"player": "Chris Rodriguez Jr.", "pos": "RB", "points": 0.0, "team": "Joe Buck Yourself"},
+    {"player": "DeVonta Smith", "pos": "WR", "points": 0.0, "team": "Beth's Best Team"},
+    {"player": "Ollie Gordon II", "pos": "RB", "points": 0.0, "team": "Joe Buck Yourself", "injuryStatus": "DOUBTFUL"},
+    {"player": "Quinshon Judkins", "pos": "RB", "points": 0.0, "team": "Auto Draft All Stars", "injuryStatus": "QUESTIONABLE"},
+    {"player": "Travis Hunter", "pos": "WR", "points": 0.0, "team": "Bilbo Flagons"}
+  ],
+  "benchStandouts": [
+    {"team": "Schrammel's Mammals", "player": "Bryce Young", "points": 28.18},
+    {"team": "You Underestimate My Bowers", "player": "Anthony Richardson Sr.", "points": 26.5},
+    {"team": "Jake's Supreme Team", "player": "Chase Brown", "points": 19.0},
+    {"team": "Brady's Brilliant Team", "player": "Tony Pollard", "points": 22.3}
+  ],
+  "benchPointsByTeam": [
+    {"team": "Brady's Brilliant Team", "benchPoints": 76.4},
+    {"team": "Jake's Supreme Team", "benchPoints": 62.0},
+    {"team": "Schrammel's Mammals", "benchPoints": 53.98},
+    {"team": "Chuba Chuba Choo Choo", "benchPoints": 55.3},
+    {"team": "You Underestimate My Bowers", "benchPoints": 52.86},
+    {"team": "Johnny Utah", "benchPoints": 41.92},
+    {"team": "All Gas, No Brake", "benchPoints": 39.34},
+    {"team": "Joe Buck Yourself", "benchPoints": 23.9},
+    {"team": "Beth's Best Team", "benchPoints": 24.54},
+    {"team": "Joe's Finest Team", "benchPoints": 19.8},
+    {"team": "Bilbo Flagons", "benchPoints": 14.5},
+    {"team": "Auto Draft All Stars", "benchPoints": 22.56}
+  ]
+}

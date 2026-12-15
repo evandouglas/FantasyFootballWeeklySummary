@@ -1,0 +1,79 @@
+{
+  "league": "The Baird Minimum",
+  "season": 2026,
+  "week": 14,
+  "regularSeasonFinale": true,
+  "playoffTeamCount": 6,
+  "matchups": [
+    {"away": "Auto Draft All Stars", "awayOwner": "Sara", "awayScore": 73.98, "home": "Brady's Brilliant Team", "homeOwner": "Brady", "homeScore": 90.66, "winner": "Brady's Brilliant Team", "margin": 16.68, "upset": false},
+    {"away": "All Gas, No Brake", "awayOwner": "Zack", "awayScore": 127.3, "home": "Chuba Chuba Choo Choo", "homeOwner": "Evan", "homeScore": 158.64, "winner": "Chuba Chuba Choo Choo", "margin": 31.34, "upset": false},
+    {"away": "Bilbo Flagons", "awayOwner": "William", "awayScore": 95.18, "home": "Johnny Utah", "homeOwner": "Justin", "homeScore": 100.58, "winner": "Johnny Utah", "margin": 5.4, "upset": false},
+    {"away": "Joe Buck Yourself", "awayOwner": "Riya", "awayScore": 82.88, "home": "You Underestimate My Bowers", "homeOwner": "Rob", "homeScore": 89.2, "winner": "You Underestimate My Bowers", "margin": 6.32, "upset": false},
+    {"away": "Jake's Supreme Team", "awayOwner": "Jake", "awayScore": 114.94, "home": "Joe's Finest Team", "homeOwner": "Joe", "homeScore": 102.34, "winner": "Jake's Supreme Team", "margin": 12.6, "upset": true},
+    {"away": "Beth's Best Team", "awayOwner": "Beth", "awayScore": 135.04, "home": "Schrammel's Mammals", "homeOwner": "Carl", "homeScore": 102.88, "winner": "Beth's Best Team", "margin": 32.16, "upset": true}
+  ],
+  "sortedScores": [
+    {"team": "Chuba Chuba Choo Choo", "score": 158.64},
+    {"team": "Beth's Best Team", "score": 135.04},
+    {"team": "All Gas, No Brake", "score": 127.3},
+    {"team": "Jake's Supreme Team", "score": 114.94},
+    {"team": "Schrammel's Mammals", "score": 102.88},
+    {"team": "Joe's Finest Team", "score": 102.34},
+    {"team": "Johnny Utah", "score": 100.58},
+    {"team": "Bilbo Flagons", "score": 95.18},
+    {"team": "Brady's Brilliant Team", "score": 90.66},
+    {"team": "You Underestimate My Bowers", "score": 89.2},
+    {"team": "Joe Buck Yourself", "score": 82.88},
+    {"team": "Auto Draft All Stars", "score": 73.98}
+  ],
+  "superlatives": {
+    "biggestBlowout": {"winner": "Beth's Best Team", "loser": "Schrammel's Mammals", "margin": 32.16},
+    "closestGame": {"winner": "Johnny Utah", "loser": "Bilbo Flagons", "margin": 5.4},
+    "highestScore": {"team": "Chuba Chuba Choo Choo", "score": 158.64},
+    "lowestScore": {"team": "Auto Draft All Stars", "score": 73.98},
+    "playerOfWeek": {"player": "Jaxon Smith-Njigba", "pos": "WR", "nflTeam": "SEA", "points": 38.6, "fantasyTeam": "All Gas, No Brake"},
+    "benchWarmer": {"team": "Schrammel's Mammals", "player": "Bryce Young", "points": 28.18},
+    "mostAccurateLineup": {"team": "All Gas, No Brake", "accuracyPct": 95.8, "actual": 127.3, "optimal": 132.9},
+    "leastAccurateLineup": {"team": "Schrammel's Mammals", "accuracyPct": 80.2, "actual": 102.88, "optimal": 128.28}
+  },
+  "streaks": {
+    "hot": [{"team": "Brady's Brilliant Team", "owner": "Brady", "length": 7, "type": "WIN"}],
+    "cold": [{"team": "All Gas, No Brake", "owner": "Zack", "length": 8, "type": "LOSS"}]
+  },
+  "injuries": {
+    "mergeSucceeded": true,
+    "thinLineups": [
+      {"team": "Auto Draft All Stars", "player": "Quinshon Judkins", "status": "QUESTIONABLE"},
+      {"team": "All Gas, No Brake", "player": "Tucker Kraft", "status": "OUT"},
+      {"team": "All Gas, No Brake", "player": "Trevor Lawrence", "status": "QUESTIONABLE"},
+      {"team": "Johnny Utah", "player": "Caleb Douglas", "status": "QUESTIONABLE"},
+      {"team": "Joe Buck Yourself", "player": "Mike Evans", "status": "QUESTIONABLE"},
+      {"team": "Joe Buck Yourself", "player": "Ollie Gordon II", "status": "DOUBTFUL"},
+      {"team": "You Underestimate My Bowers", "player": "Sione Vaki", "status": "QUESTIONABLE"},
+      {"team": "Schrammel's Mammals", "player": "Deebo Samuel Sr.", "status": "QUESTIONABLE"},
+      {"team": "Schrammel's Mammals", "player": "Denzel Boston", "status": "QUESTIONABLE"}
+    ],
+    "mostInjuredTeam": {"team": "Joe Buck Yourself", "count": 4}
+  },
+  "primetime": {
+    "closerGameId": "401873123",
+    "notable": [
+      {"team": "Joe Buck Yourself", "owner": "Riya", "player": "Jakobi Meyers", "points": 19.3, "note": "Monday closer (Steelers-Jaguars), kept the loss to a 6.32 margin"},
+      {"team": "Bilbo Flagons", "owner": "William", "player": "Travis Hunter", "points": 0.0, "note": "goose egg in the Monday closer, still won"}
+    ]
+  },
+  "finalStandings": [
+    {"seed": 1, "team": "Chuba Chuba Choo Choo", "owner": "Evan", "record": "11-3"},
+    {"seed": 2, "team": "Johnny Utah", "owner": "Justin", "record": "10-4"},
+    {"seed": 3, "team": "Bilbo Flagons", "owner": "William", "record": "9-5"},
+    {"seed": 4, "team": "You Underestimate My Bowers", "owner": "Rob", "record": "8-6"},
+    {"seed": 5, "team": "Brady's Brilliant Team", "owner": "Brady", "record": "8-6"},
+    {"seed": 6, "team": "Auto Draft All Stars", "owner": "Sara", "record": "6-8", "note": "clinched final playoff spot on tiebreak despite posting the week's lowest score"},
+    {"seed": 7, "team": "Joe's Finest Team", "owner": "Joe", "record": "6-8", "note": "eliminated on tiebreak"},
+    {"seed": 8, "team": "Jake's Supreme Team", "owner": "Jake", "record": "6-8", "note": "eliminated despite winning this week"},
+    {"seed": 9, "team": "Beth's Best Team", "owner": "Beth", "record": "6-8"},
+    {"seed": 10, "team": "All Gas, No Brake", "owner": "Zack", "record": "5-9"},
+    {"seed": 11, "team": "Schrammel's Mammals", "owner": "Carl", "record": "5-9"},
+    {"seed": 12, "team": "Joe Buck Yourself", "owner": "Riya", "record": "4-10"}
+  ]
+}
