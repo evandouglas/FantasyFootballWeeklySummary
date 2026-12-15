@@ -1,0 +1,79 @@
+{
+  "league": "Baird IT",
+  "season": 2026,
+  "week": 14,
+  "regularSeasonFinale": true,
+  "playoffTeamCount": 6,
+  "matchups": [
+    {"away": "The Maddy Efffect", "awayOwner": "Madalyn", "awayScore": 92.12, "home": "The Ladd Fathers", "homeOwner": "Ryan", "homeScore": 95.64, "winner": "The Ladd Fathers", "margin": 3.52, "upset": false},
+    {"away": "I am Kenough", "awayOwner": "Evan", "awayScore": 109.5, "home": "DEFENSE DADDIES", "homeOwner": "Benjamin", "homeScore": 100.08, "winner": "I am Kenough", "margin": 9.42, "upset": false},
+    {"away": "Jackson's Jukes", "awayOwner": "Julianna", "awayScore": 117.54, "home": "InstantRiyaPlay", "homeOwner": "Riya", "homeScore": 171.1, "winner": "InstantRiyaPlay", "margin": 53.56, "upset": true},
+    {"away": "HOT BOYZ", "awayOwner": "Michael", "awayScore": 62.54, "home": "Green Egbukas and Hampton", "homeOwner": "Rob", "homeScore": 155.42, "winner": "Green Egbukas and Hampton", "margin": 92.88, "upset": false},
+    {"away": "First and Freestyle", "awayOwner": "Mike", "awayScore": 170.4, "home": "Game of Throws", "homeOwner": "Demarion", "homeScore": 87.0, "winner": "First and Freestyle", "margin": 83.4, "upset": false},
+    {"away": "Packlog Bearslayers", "awayOwner": "jerome", "awayScore": 120.28, "home": "Hurricane Ditka", "homeOwner": "Nick", "homeScore": 134.88, "winner": "Hurricane Ditka", "margin": 14.6, "upset": true}
+  ],
+  "sortedScores": [
+    {"team": "InstantRiyaPlay", "score": 171.1},
+    {"team": "First and Freestyle", "score": 170.4},
+    {"team": "Green Egbukas and Hampton", "score": 155.42},
+    {"team": "Hurricane Ditka", "score": 134.88},
+    {"team": "Packlog Bearslayers", "score": 120.28},
+    {"team": "Jackson's Jukes", "score": 117.54},
+    {"team": "I am Kenough", "score": 109.5},
+    {"team": "DEFENSE DADDIES", "score": 100.08},
+    {"team": "The Ladd Fathers", "score": 95.64},
+    {"team": "The Maddy Efffect", "score": 92.12},
+    {"team": "Game of Throws", "score": 87.0},
+    {"team": "HOT BOYZ", "score": 62.54}
+  ],
+  "superlatives": {
+    "biggestBlowout": {"winner": "Green Egbukas and Hampton", "loser": "HOT BOYZ", "margin": 92.88},
+    "closestGame": {"winner": "The Ladd Fathers", "loser": "The Maddy Efffect", "margin": 3.52},
+    "highestScore": {"team": "InstantRiyaPlay", "score": 171.1},
+    "lowestScore": {"team": "HOT BOYZ", "score": 62.54},
+    "playerOfWeek": {"player": "Josh Allen", "pos": "QB", "nflTeam": "BUF", "points": 42.14, "fantasyTeam": "First and Freestyle"},
+    "benchWarmer": {"team": "Green Egbukas and Hampton", "player": "Anthony Richardson Sr.", "points": 32.5},
+    "mostAccurateLineup": {"team": "InstantRiyaPlay", "accuracyPct": 100.0, "actual": 171.1, "optimal": 171.1},
+    "leastAccurateLineup": {"team": "HOT BOYZ", "accuracyPct": 60.5, "actual": 62.54, "optimal": 103.4}
+  },
+  "qbDuel": {"team": "First and Freestyle", "owner": "Mike", "qb1": "Josh Allen", "qb1Points": 42.14, "qb2": "Sam Darnold", "qb2Points": 39.36},
+  "streaks": {
+    "hot": [{"team": "Packlog Bearslayers", "owner": "jerome", "length": "ended at 5 after loss"}],
+    "cold": [{"team": "Game of Throws", "owner": "Demarion", "length": 4, "type": "LOSS"}]
+  },
+  "injuries": {
+    "mergeSucceeded": true,
+    "thinLineups": [
+      {"team": "The Ladd Fathers", "player": "Trevor Lawrence", "status": "QUESTIONABLE"},
+      {"team": "I am Kenough", "player": "Patrick Mahomes", "status": "QUESTIONABLE"},
+      {"team": "HOT BOYZ", "player": "Michael Penix Jr.", "status": "INJURY_RESERVE"},
+      {"team": "Green Egbukas and Hampton", "player": "Sione Vaki", "status": "QUESTIONABLE"},
+      {"team": "Game of Throws", "player": "Jadarian Price", "status": "INJURY_RESERVE"},
+      {"team": "Game of Throws", "player": "Tucker Kraft", "status": "OUT"},
+      {"team": "Game of Throws", "player": "Malik Washington", "status": "INJURY_RESERVE"}
+    ],
+    "mostInjuredTeam": {"team": "Game of Throws", "count": 4}
+  },
+  "primetime": {
+    "openerGameId": "401873109",
+    "closerGameId": "401873123",
+    "notable": [
+      {"team": "HOT BOYZ", "owner": "Michael", "player": "Travis Hunter", "points": 17.0, "note": "Monday night closer, too little too late in a 92.88-point blowout loss"},
+      {"team": "The Maddy Efffect", "owner": "Madalyn", "player": "DK Metcalf", "points": 10.6, "note": "Monday night closer, came up just short of a win by 3.52"}
+    ]
+  },
+  "finalStandings": [
+    {"seed": 1, "team": "Jackson's Jukes", "owner": "Julianna", "record": "12-2"},
+    {"seed": 2, "team": "Packlog Bearslayers", "owner": "jerome", "record": "11-3"},
+    {"seed": 3, "team": "I am Kenough", "owner": "Evan", "record": "10-4"},
+    {"seed": 4, "team": "InstantRiyaPlay", "owner": "Riya", "record": "8-6"},
+    {"seed": 5, "team": "Hurricane Ditka", "owner": "Nick", "record": "8-6"},
+    {"seed": 6, "team": "First and Freestyle", "owner": "Mike", "record": "7-7", "note": "clinched final playoff spot on tiebreak"},
+    {"seed": 7, "team": "The Maddy Efffect", "owner": "Madalyn", "record": "7-7", "note": "eliminated on tiebreak"},
+    {"seed": 8, "team": "DEFENSE DADDIES", "owner": "Benjamin", "record": "7-7", "note": "eliminated on tiebreak"},
+    {"seed": 9, "team": "The Ladd Fathers", "owner": "Ryan", "record": "6-8"},
+    {"seed": 10, "team": "Green Egbukas and Hampton", "owner": "Rob", "record": "5-9"},
+    {"seed": 11, "team": "HOT BOYZ", "owner": "Michael", "record": "2-12"},
+    {"seed": 12, "team": "Game of Throws", "owner": "Demarion", "record": "1-13"}
+  ]
+}
