@@ -1,0 +1,332 @@
+{
+  "league": "BairdIT",
+  "season": 2026,
+  "week": 15,
+  "games": [
+    {
+      "tier": "WINNERS_BRACKET",
+      "home": "InstantRiyaPlay",
+      "away": "Hurricane Ditka",
+      "hs": 150.38,
+      "as_": 123.64,
+      "winner": "InstantRiyaPlay",
+      "loser": "Hurricane Ditka",
+      "margin": 26.74,
+      "loser_rank": 4,
+      "upset": false
+    },
+    {
+      "tier": "WINNERS_BRACKET",
+      "home": "I am Kenough",
+      "away": "First and Freestyle",
+      "hs": 123.94,
+      "as_": 149.58,
+      "winner": "First and Freestyle",
+      "loser": "I am Kenough",
+      "margin": 25.64,
+      "loser_rank": 3,
+      "upset": false
+    },
+    {
+      "tier": "LOSERS_CONSOLATION_LADDER",
+      "home": "The Maddy Efffect ",
+      "away": "DEFENSE DADDIES",
+      "hs": 102.88,
+      "as_": 102.28,
+      "winner": "The Maddy Efffect ",
+      "loser": "DEFENSE DADDIES",
+      "margin": 0.6,
+      "loser_rank": 8,
+      "upset": false
+    },
+    {
+      "tier": "LOSERS_CONSOLATION_LADDER",
+      "home": "The Ladd Fathers",
+      "away": "Green Egbukas and Hampton",
+      "hs": 80.22,
+      "as_": 107.2,
+      "winner": "Green Egbukas and Hampton",
+      "loser": "The Ladd Fathers",
+      "margin": 26.98,
+      "loser_rank": 9,
+      "upset": false
+    },
+    {
+      "tier": "LOSERS_CONSOLATION_LADDER",
+      "home": "HOT BOYZ",
+      "away": "Game of Throws",
+      "hs": 110.48,
+      "as_": 53.44,
+      "winner": "HOT BOYZ",
+      "loser": "Game of Throws",
+      "margin": 57.04,
+      "loser_rank": 10,
+      "upset": false
+    }
+  ],
+  "byes": [
+    "Jackson\u2019s Jukes",
+    "Packlog Bearslayers"
+  ],
+  "sorted_scores": [
+    [
+      150.38,
+      2,
+      "InstantRiyaPlay"
+    ],
+    [
+      149.58,
+      7,
+      "First and Freestyle"
+    ],
+    [
+      123.94,
+      8,
+      "I am Kenough"
+    ],
+    [
+      123.64,
+      12,
+      "Hurricane Ditka"
+    ],
+    [
+      110.48,
+      13,
+      "HOT BOYZ"
+    ],
+    [
+      107.2,
+      5,
+      "Green Egbukas and Hampton"
+    ],
+    [
+      102.88,
+      4,
+      "The Maddy Efffect "
+    ],
+    [
+      102.28,
+      6,
+      "DEFENSE DADDIES"
+    ],
+    [
+      80.22,
+      1,
+      "The Ladd Fathers"
+    ],
+    [
+      53.44,
+      3,
+      "Game of Throws"
+    ]
+  ],
+  "player_of_week": {
+    "name": "Josh Allen",
+    "pos": 1,
+    "slot": 0,
+    "pts": 39.54,
+    "injuryStatus": "ACTIVE",
+    "injured": false,
+    "externalId": "401873126",
+    "team": "First and Freestyle"
+  },
+  "bench_totals": {
+    "InstantRiyaPlay": 25.1,
+    "Hurricane Ditka": 57.06,
+    "I am Kenough": 33.26,
+    "First and Freestyle": 24.7,
+    "The Maddy Efffect ": 63.1,
+    "DEFENSE DADDIES": 24.9,
+    "The Ladd Fathers": 19.5,
+    "Green Egbukas and Hampton": 30.68,
+    "HOT BOYZ": 71.34,
+    "Game of Throws": 54.64
+  },
+  "starter_totals": {
+    "InstantRiyaPlay": 135.98,
+    "Hurricane Ditka": 112.44,
+    "I am Kenough": 99.64,
+    "First and Freestyle": 137.68,
+    "The Maddy Efffect ": 99.28,
+    "DEFENSE DADDIES": 102.28,
+    "The Ladd Fathers": 77.42,
+    "Green Egbukas and Hampton": 104.1,
+    "HOT BOYZ": 98.98,
+    "Game of Throws": 53.44
+  },
+  "bench_outscores_starters": [
+    "Game of Throws"
+  ],
+  "bench_blunders": {
+    "Hurricane Ditka": 2,
+    "The Maddy Efffect ": 2,
+    "HOT BOYZ": 2
+  },
+  "injury_counts": {
+    "InstantRiyaPlay": 1,
+    "Hurricane Ditka": 3,
+    "I am Kenough": 1,
+    "First and Freestyle": 1,
+    "The Maddy Efffect ": 2,
+    "DEFENSE DADDIES": 1,
+    "The Ladd Fathers": 1,
+    "Green Egbukas and Hampton": 1,
+    "HOT BOYZ": 1,
+    "Game of Throws": 4
+  },
+  "thin_lineups": {
+    "Hurricane Ditka": [
+      [
+        "Zach Charbonnet",
+        "QUESTIONABLE"
+      ],
+      [
+        "Dillon Thieneman",
+        "QUESTIONABLE"
+      ]
+    ],
+    "I am Kenough": [
+      [
+        "Saquon Barkley",
+        "QUESTIONABLE"
+      ]
+    ],
+    "The Maddy Efffect ": [
+      [
+        "Joe Milton III",
+        "DOUBTFUL"
+      ]
+    ],
+    "The Ladd Fathers": [
+      [
+        "Trevor Lawrence",
+        "QUESTIONABLE"
+      ],
+      [
+        "DeVonta Smith",
+        "QUESTIONABLE"
+      ],
+      [
+        "Alex Singleton",
+        "QUESTIONABLE"
+      ]
+    ],
+    "HOT BOYZ": [
+      [
+        "Bijan Robinson",
+        "QUESTIONABLE"
+      ],
+      [
+        "Will Anderson Jr.",
+        "QUESTIONABLE"
+      ]
+    ],
+    "Game of Throws": [
+      [
+        "Chase Brown",
+        "QUESTIONABLE"
+      ]
+    ]
+  },
+  "streaks": {
+    "The Ladd Fathers": {
+      "type": "WIN",
+      "length": 1,
+      "wins": 6,
+      "losses": 8
+    },
+    "InstantRiyaPlay": {
+      "type": "WIN",
+      "length": 4,
+      "wins": 8,
+      "losses": 6
+    },
+    "Game of Throws": {
+      "type": "LOSS",
+      "length": 4,
+      "wins": 1,
+      "losses": 13
+    },
+    "The Maddy Efffect ": {
+      "type": "LOSS",
+      "length": 2,
+      "wins": 7,
+      "losses": 7
+    },
+    "Green Egbukas and Hampton": {
+      "type": "WIN",
+      "length": 1,
+      "wins": 5,
+      "losses": 9
+    },
+    "DEFENSE DADDIES": {
+      "type": "LOSS",
+      "length": 1,
+      "wins": 7,
+      "losses": 7
+    },
+    "First and Freestyle": {
+      "type": "WIN",
+      "length": 1,
+      "wins": 7,
+      "losses": 7
+    },
+    "I am Kenough": {
+      "type": "WIN",
+      "length": 2,
+      "wins": 10,
+      "losses": 4
+    },
+    "Jackson\u2019s Jukes": {
+      "type": "LOSS",
+      "length": 1,
+      "wins": 12,
+      "losses": 2
+    },
+    "Hurricane Ditka": {
+      "type": "WIN",
+      "length": 3,
+      "wins": 8,
+      "losses": 6
+    },
+    "HOT BOYZ": {
+      "type": "LOSS",
+      "length": 7,
+      "wins": 2,
+      "losses": 12
+    },
+    "Packlog Bearslayers": {
+      "type": "LOSS",
+      "length": 1,
+      "wins": 11,
+      "losses": 3
+    }
+  },
+  "playoff_seeds": {
+    "The Ladd Fathers": 9,
+    "InstantRiyaPlay": 4,
+    "Game of Throws": 12,
+    "The Maddy Efffect ": 7,
+    "Green Egbukas and Hampton": 10,
+    "DEFENSE DADDIES": 8,
+    "First and Freestyle": 6,
+    "I am Kenough": 3,
+    "Jackson\u2019s Jukes": 1,
+    "Hurricane Ditka": 5,
+    "HOT BOYZ": 11,
+    "Packlog Bearslayers": 2
+  },
+  "positions_rostered": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "has_dst": false,
+  "has_k": false
+}

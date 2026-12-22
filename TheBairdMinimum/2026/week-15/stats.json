@@ -1,0 +1,325 @@
+{
+  "league": "TheBairdMinimum",
+  "season": 2026,
+  "week": 15,
+  "games": [
+    {
+      "tier": "WINNERS_BRACKET",
+      "home": "You Underestimate My Bowers",
+      "away": "Brady's Brilliant Team",
+      "hs": 96.9,
+      "as_": 127.1,
+      "winner": "Brady's Brilliant Team",
+      "loser": "You Underestimate My Bowers",
+      "margin": 30.2,
+      "loser_rank": 6,
+      "upset": false
+    },
+    {
+      "tier": "WINNERS_BRACKET",
+      "home": "Bilbo Flagons",
+      "away": "Auto Draft All Stars",
+      "hs": 58.4,
+      "as_": 106.68,
+      "winner": "Auto Draft All Stars",
+      "loser": "Bilbo Flagons",
+      "margin": 48.28,
+      "loser_rank": 10,
+      "upset": false
+    },
+    {
+      "tier": "LOSERS_CONSOLATION_LADDER",
+      "home": "Joe's Finest Team",
+      "away": "Jake's Supreme Team",
+      "hs": 92.44,
+      "as_": 104.46,
+      "winner": "Jake's Supreme Team",
+      "loser": "Joe's Finest Team",
+      "margin": 12.02,
+      "loser_rank": 7,
+      "upset": false
+    },
+    {
+      "tier": "LOSERS_CONSOLATION_LADDER",
+      "home": "Beth's Best Team",
+      "away": "All Gas, No Brake",
+      "hs": 110.84,
+      "as_": 115.8,
+      "winner": "All Gas, No Brake",
+      "loser": "Beth's Best Team",
+      "margin": 4.96,
+      "loser_rank": 3,
+      "upset": false
+    },
+    {
+      "tier": "LOSERS_CONSOLATION_LADDER",
+      "home": "Schrammel's Mammals",
+      "away": "Joe Buck Yourself",
+      "hs": 85.2,
+      "as_": 65.44,
+      "winner": "Schrammel's Mammals",
+      "loser": "Joe Buck Yourself",
+      "margin": 19.76,
+      "loser_rank": 9,
+      "upset": false
+    }
+  ],
+  "byes": [
+    "Chuba Chuba Choo Choo",
+    "Johnny Utah"
+  ],
+  "sorted_scores": [
+    [
+      127.1,
+      12,
+      "Brady's Brilliant Team"
+    ],
+    [
+      115.8,
+      10,
+      "All Gas, No Brake"
+    ],
+    [
+      110.84,
+      14,
+      "Beth's Best Team"
+    ],
+    [
+      106.68,
+      6,
+      "Auto Draft All Stars"
+    ],
+    [
+      104.46,
+      11,
+      "Jake's Supreme Team"
+    ],
+    [
+      96.9,
+      7,
+      "You Underestimate My Bowers"
+    ],
+    [
+      92.44,
+      13,
+      "Joe's Finest Team"
+    ],
+    [
+      85.2,
+      5,
+      "Schrammel's Mammals"
+    ],
+    [
+      65.44,
+      1,
+      "Joe Buck Yourself"
+    ],
+    [
+      58.4,
+      3,
+      "Bilbo Flagons"
+    ]
+  ],
+  "player_of_week": {
+    "name": "Josh Allen",
+    "pos": 1,
+    "slot": 0,
+    "pts": 32.54,
+    "injuryStatus": "ACTIVE",
+    "injured": false,
+    "externalId": "401873126",
+    "team": "Beth's Best Team"
+  },
+  "bench_totals": {
+    "You Underestimate My Bowers": 25.48,
+    "Brady's Brilliant Team": 49.3,
+    "Bilbo Flagons": 24.7,
+    "Auto Draft All Stars": 34.48,
+    "Joe's Finest Team": 51.66,
+    "Jake's Supreme Team": 54.9,
+    "Beth's Best Team": 48.68,
+    "All Gas, No Brake": 55.8,
+    "Schrammel's Mammals": 50.04,
+    "Joe Buck Yourself": 69.3
+  },
+  "starter_totals": {
+    "You Underestimate My Bowers": 92.0,
+    "Brady's Brilliant Team": 110.3,
+    "Bilbo Flagons": 55.8,
+    "Auto Draft All Stars": 86.58,
+    "Joe's Finest Team": 90.74,
+    "Jake's Supreme Team": 101.66,
+    "Beth's Best Team": 95.94,
+    "All Gas, No Brake": 89.5,
+    "Schrammel's Mammals": 77.7,
+    "Joe Buck Yourself": 65.44
+  },
+  "bench_outscores_starters": [
+    "Joe Buck Yourself"
+  ],
+  "bench_blunders": {
+    "Jake's Supreme Team": 2,
+    "All Gas, No Brake": 2
+  },
+  "injury_counts": {
+    "You Underestimate My Bowers": 1,
+    "Bilbo Flagons": 3,
+    "Auto Draft All Stars": 2,
+    "Joe's Finest Team": 2,
+    "All Gas, No Brake": 2,
+    "Schrammel's Mammals": 2,
+    "Joe Buck Yourself": 3
+  },
+  "thin_lineups": {
+    "Brady's Brilliant Team": [
+      [
+        "Josh Jacobs",
+        "QUESTIONABLE"
+      ]
+    ],
+    "Auto Draft All Stars": [
+      [
+        "Quinshon Judkins",
+        "QUESTIONABLE"
+      ]
+    ],
+    "Joe's Finest Team": [
+      [
+        "Drake London",
+        "QUESTIONABLE"
+      ]
+    ],
+    "Jake's Supreme Team": [
+      [
+        "Chase Brown",
+        "QUESTIONABLE"
+      ]
+    ],
+    "Beth's Best Team": [
+      [
+        "DeVonta Smith",
+        "QUESTIONABLE"
+      ]
+    ],
+    "All Gas, No Brake": [
+      [
+        "Trevor Lawrence",
+        "QUESTIONABLE"
+      ]
+    ],
+    "Schrammel's Mammals": [
+      [
+        "Carnell Tate",
+        "QUESTIONABLE"
+      ]
+    ],
+    "Joe Buck Yourself": [
+      [
+        "Mike Evans",
+        "QUESTIONABLE"
+      ],
+      [
+        "Ollie Gordon II",
+        "QUESTIONABLE"
+      ]
+    ]
+  },
+  "streaks": {
+    "Joe Buck Yourself": {
+      "type": "LOSS",
+      "length": 2,
+      "wins": 4,
+      "losses": 10
+    },
+    "Chuba Chuba Choo Choo": {
+      "type": "WIN",
+      "length": 4,
+      "wins": 11,
+      "losses": 3
+    },
+    "Bilbo Flagons": {
+      "type": "LOSS",
+      "length": 1,
+      "wins": 9,
+      "losses": 5
+    },
+    "Schrammel's Mammals": {
+      "type": "LOSS",
+      "length": 1,
+      "wins": 5,
+      "losses": 9
+    },
+    "Auto Draft All Stars": {
+      "type": "LOSS",
+      "length": 2,
+      "wins": 6,
+      "losses": 8
+    },
+    "You Underestimate My Bowers": {
+      "type": "WIN",
+      "length": 2,
+      "wins": 8,
+      "losses": 6
+    },
+    "Johnny Utah": {
+      "type": "WIN",
+      "length": 1,
+      "wins": 10,
+      "losses": 4
+    },
+    "All Gas, No Brake": {
+      "type": "LOSS",
+      "length": 8,
+      "wins": 5,
+      "losses": 9
+    },
+    "Jake's Supreme Team": {
+      "type": "WIN",
+      "length": 2,
+      "wins": 6,
+      "losses": 8
+    },
+    "Brady's Brilliant Team": {
+      "type": "WIN",
+      "length": 7,
+      "wins": 8,
+      "losses": 6
+    },
+    "Joe's Finest Team": {
+      "type": "LOSS",
+      "length": 2,
+      "wins": 6,
+      "losses": 8
+    },
+    "Beth's Best Team": {
+      "type": "WIN",
+      "length": 1,
+      "wins": 6,
+      "losses": 8
+    }
+  },
+  "playoff_seeds": {
+    "Joe Buck Yourself": 12,
+    "Chuba Chuba Choo Choo": 1,
+    "Bilbo Flagons": 3,
+    "Schrammel's Mammals": 11,
+    "Auto Draft All Stars": 6,
+    "You Underestimate My Bowers": 4,
+    "Johnny Utah": 2,
+    "All Gas, No Brake": 10,
+    "Jake's Supreme Team": 8,
+    "Brady's Brilliant Team": 5,
+    "Joe's Finest Team": 7,
+    "Beth's Best Team": 9
+  },
+  "positions_rostered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    16
+  ],
+  "has_dst": true,
+  "has_k": true
+}

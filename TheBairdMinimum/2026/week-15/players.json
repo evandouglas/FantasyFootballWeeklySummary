@@ -1,0 +1,330 @@
+{
+  "top_starters": [
+    {
+      "name": "Josh Allen",
+      "pos": 1,
+      "slot": 0,
+      "pts": 32.54,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873126",
+      "team": "Beth's Best Team"
+    },
+    {
+      "name": "Tetairoa McMillan",
+      "pos": 3,
+      "slot": 4,
+      "pts": 31.6,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873129",
+      "team": "Brady's Brilliant Team"
+    },
+    {
+      "name": "Bryce Young",
+      "pos": 1,
+      "slot": 0,
+      "pts": 30.5,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873129",
+      "team": "Schrammel's Mammals"
+    },
+    {
+      "name": "Dak Prescott",
+      "pos": 1,
+      "slot": 0,
+      "pts": 28.04,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873136",
+      "team": "Joe's Finest Team"
+    },
+    {
+      "name": "Jordan Love",
+      "pos": 1,
+      "slot": 0,
+      "pts": 27.3,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873133",
+      "team": "Bilbo Flagons"
+    },
+    {
+      "name": "Christian McCaffrey",
+      "pos": 2,
+      "slot": 2,
+      "pts": 24.7,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873124",
+      "team": "Brady's Brilliant Team"
+    },
+    {
+      "name": "Kenneth Walker III",
+      "pos": 2,
+      "slot": 2,
+      "pts": 24.3,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873139",
+      "team": "All Gas, No Brake"
+    },
+    {
+      "name": "Ja'Marr Chase",
+      "pos": 3,
+      "slot": 4,
+      "pts": 22.6,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873129",
+      "team": "Joe's Finest Team"
+    }
+  ],
+  "top_bench": [
+    {
+      "name": "Caleb Williams",
+      "pos": 1,
+      "slot": 20,
+      "pts": 32.04,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873126",
+      "team": "Schrammel's Mammals"
+    },
+    {
+      "name": "Jahmyr Gibbs",
+      "pos": 2,
+      "slot": 20,
+      "pts": 28.7,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873138",
+      "team": "Joe Buck Yourself"
+    },
+    {
+      "name": "Fernando Mendoza",
+      "pos": 1,
+      "slot": 20,
+      "pts": 27.96,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873137",
+      "team": "Joe's Finest Team"
+    },
+    {
+      "name": "Braelon Allen",
+      "pos": 2,
+      "slot": 20,
+      "pts": 19.1,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873135",
+      "team": "Jake's Supreme Team"
+    },
+    {
+      "name": "Kirk Cousins",
+      "pos": 1,
+      "slot": 20,
+      "pts": 18.78,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873138",
+      "team": "Beth's Best Team"
+    },
+    {
+      "name": "Cam Skattebo",
+      "pos": 2,
+      "slot": 20,
+      "pts": 18.7,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873130",
+      "team": "All Gas, No Brake"
+    },
+    {
+      "name": "Luther Burden III",
+      "pos": 3,
+      "slot": 20,
+      "pts": 18.2,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873126",
+      "team": "Jake's Supreme Team"
+    },
+    {
+      "name": "Matthew Stafford",
+      "pos": 1,
+      "slot": 20,
+      "pts": 15.0,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873136",
+      "team": "All Gas, No Brake"
+    }
+  ],
+  "goose_eggs": [
+    {
+      "name": "Drew Stevens",
+      "pos": 5,
+      "slot": 17,
+      "pts": 2.0,
+      "injuryStatus": "INJURY_RESERVE",
+      "injured": true,
+      "externalId": "401873127",
+      "team": "Bilbo Flagons"
+    },
+    {
+      "name": "Spencer Shrader",
+      "pos": 5,
+      "slot": 17,
+      "pts": 2.0,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873131",
+      "team": "Beth's Best Team"
+    },
+    {
+      "name": "Travis Hunter",
+      "pos": 3,
+      "slot": 4,
+      "pts": 1.6,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873132",
+      "team": "Bilbo Flagons"
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "pos": 2,
+      "slot": 2,
+      "pts": 1.5,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873132",
+      "team": "Joe Buck Yourself"
+    },
+    {
+      "name": "Chig Okonkwo",
+      "pos": 4,
+      "slot": 6,
+      "pts": 1.4,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873127",
+      "team": "Brady's Brilliant Team"
+    },
+    {
+      "name": "Alvin Kamara",
+      "pos": 2,
+      "slot": 2,
+      "pts": 1.4,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873134",
+      "team": "Bilbo Flagons"
+    },
+    {
+      "name": "Dalton Kincaid",
+      "pos": 4,
+      "slot": 6,
+      "pts": 1.1,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873126",
+      "team": "Jake's Supreme Team"
+    },
+    {
+      "name": "Malachi Fields",
+      "pos": 3,
+      "slot": 4,
+      "pts": 1.0,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873130",
+      "team": "Auto Draft All Stars"
+    },
+    {
+      "name": "Quinshon Judkins",
+      "pos": 2,
+      "slot": 2,
+      "pts": 0.0,
+      "injuryStatus": "QUESTIONABLE",
+      "injured": false,
+      "externalId": "401873130",
+      "team": "Auto Draft All Stars"
+    },
+    {
+      "name": "Drake London",
+      "pos": 3,
+      "slot": 4,
+      "pts": 0.0,
+      "injuryStatus": "QUESTIONABLE",
+      "injured": false,
+      "externalId": "401873127",
+      "team": "Joe's Finest Team"
+    },
+    {
+      "name": "Tucker Kraft",
+      "pos": 4,
+      "slot": 6,
+      "pts": 0.0,
+      "injuryStatus": "INJURY_RESERVE",
+      "injured": true,
+      "externalId": "401873133",
+      "team": "All Gas, No Brake"
+    },
+    {
+      "name": "Trevor Lawrence",
+      "pos": 1,
+      "slot": 0,
+      "pts": 0.0,
+      "injuryStatus": "QUESTIONABLE",
+      "injured": false,
+      "externalId": "401873132",
+      "team": "All Gas, No Brake"
+    },
+    {
+      "name": "Ollie Gordon II",
+      "pos": 2,
+      "slot": 2,
+      "pts": 0.0,
+      "injuryStatus": "QUESTIONABLE",
+      "injured": false,
+      "externalId": "401873133",
+      "team": "Joe Buck Yourself"
+    },
+    {
+      "name": "Cameron Dicker",
+      "pos": 5,
+      "slot": 17,
+      "pts": 0.0,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873124",
+      "team": "Joe Buck Yourself"
+    }
+  ],
+  "negative_scorers": [
+    {
+      "name": "Bills D/ST",
+      "pos": 16,
+      "slot": 20,
+      "pts": -1.0,
+      "injuryStatus": null,
+      "injured": false,
+      "externalId": "401873126",
+      "team": "Joe's Finest Team"
+    },
+    {
+      "name": "Bengals D/ST",
+      "pos": 16,
+      "slot": 20,
+      "pts": -8.0,
+      "injuryStatus": null,
+      "injured": false,
+      "externalId": "401873129",
+      "team": "You Underestimate My Bowers"
+    }
+  ]
+}
