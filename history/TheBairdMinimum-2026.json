@@ -586,6 +586,45 @@
         "team": "Auto Draft All Stars",
         "score": 73.98
       }
+    },
+    {
+      "week": 15,
+      "matchups": [
+        {
+          "winner": "Brady's Brilliant Team",
+          "winner_score": 127.1,
+          "loser": "You Underestimate My Bowers",
+          "loser_score": 96.9
+        },
+        {
+          "winner": "Auto Draft All Stars",
+          "winner_score": 106.68,
+          "loser": "Bilbo Flagons",
+          "loser_score": 58.4
+        },
+        {
+          "winner": "Jake's Supreme Team",
+          "winner_score": 104.46,
+          "loser": "Joe's Finest Team",
+          "loser_score": 92.44
+        },
+        {
+          "winner": "All Gas, No Brake",
+          "winner_score": 115.8,
+          "loser": "Beth's Best Team",
+          "loser_score": 110.84
+        },
+        {
+          "winner": "Schrammel's Mammals",
+          "winner_score": 85.2,
+          "loser": "Joe Buck Yourself",
+          "loser_score": 65.44
+        }
+      ],
+      "lowest_scorer": {
+        "team": "Bilbo Flagons",
+        "score": 58.4
+      }
     }
   ]
 }
