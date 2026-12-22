@@ -1,0 +1,249 @@
+{
+  "top_starters": [
+    {
+      "name": "Josh Allen",
+      "pos": 1,
+      "slot": 0,
+      "pts": 39.54,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873126",
+      "team": "First and Freestyle"
+    },
+    {
+      "name": "Bryce Young",
+      "pos": 1,
+      "slot": 7,
+      "pts": 38.5,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873129",
+      "team": "Green Egbukas and Hampton"
+    },
+    {
+      "name": "Tetairoa McMillan",
+      "pos": 3,
+      "slot": 4,
+      "pts": 31.6,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873129",
+      "team": "HOT BOYZ"
+    },
+    {
+      "name": "Fernando Mendoza",
+      "pos": 1,
+      "slot": 0,
+      "pts": 30.96,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873137",
+      "team": "Hurricane Ditka"
+    },
+    {
+      "name": "Jahmyr Gibbs",
+      "pos": 2,
+      "slot": 2,
+      "pts": 28.7,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873138",
+      "team": "InstantRiyaPlay"
+    },
+    {
+      "name": "Brock Purdy",
+      "pos": 1,
+      "slot": 0,
+      "pts": 27.58,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873124",
+      "team": "DEFENSE DADDIES"
+    },
+    {
+      "name": "Justin Herbert",
+      "pos": 1,
+      "slot": 0,
+      "pts": 27.44,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873124",
+      "team": "InstantRiyaPlay"
+    },
+    {
+      "name": "Joe Milton III",
+      "pos": 1,
+      "slot": 7,
+      "pts": 24.8,
+      "injuryStatus": "DOUBTFUL",
+      "injured": false,
+      "externalId": "401873125",
+      "team": "The Maddy Efffect "
+    }
+  ],
+  "top_bench": [
+    {
+      "name": "Caleb Williams",
+      "pos": 1,
+      "slot": 20,
+      "pts": 34.04,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873126",
+      "team": "Game of Throws"
+    },
+    {
+      "name": "Bo Nix",
+      "pos": 1,
+      "slot": 20,
+      "pts": 25.04,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873137",
+      "team": "HOT BOYZ"
+    },
+    {
+      "name": "Audric Estime",
+      "pos": 2,
+      "slot": 20,
+      "pts": 20.3,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873134",
+      "team": "HOT BOYZ"
+    },
+    {
+      "name": "Braelon Allen",
+      "pos": 2,
+      "slot": 20,
+      "pts": 20.1,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873135",
+      "team": "The Maddy Efffect "
+    },
+    {
+      "name": "Cam Skattebo",
+      "pos": 2,
+      "slot": 20,
+      "pts": 18.7,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873130",
+      "team": "Hurricane Ditka"
+    },
+    {
+      "name": "Mason Rudolph",
+      "pos": 1,
+      "slot": 20,
+      "pts": 16.26,
+      "injuryStatus": "OUT",
+      "injured": true,
+      "externalId": "401873128",
+      "team": "Hurricane Ditka"
+    },
+    {
+      "name": "Brock Bowers",
+      "pos": 4,
+      "slot": 20,
+      "pts": 15.5,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873137",
+      "team": "The Maddy Efffect "
+    },
+    {
+      "name": "Bhayshul Tuten",
+      "pos": 2,
+      "slot": 20,
+      "pts": 13.4,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873132",
+      "team": "The Maddy Efffect "
+    }
+  ],
+  "goose_eggs": [
+    {
+      "name": "Baker Mayfield",
+      "pos": 1,
+      "slot": 7,
+      "pts": 1.88,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873134",
+      "team": "Hurricane Ditka"
+    },
+    {
+      "name": "Will Anderson Jr.",
+      "pos": 10,
+      "slot": 15,
+      "pts": 1.5,
+      "injuryStatus": "QUESTIONABLE",
+      "injured": false,
+      "externalId": "401873132",
+      "team": "HOT BOYZ"
+    },
+    {
+      "name": "Jacory Croskey-Merritt",
+      "pos": 2,
+      "slot": 2,
+      "pts": 1.4,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873127",
+      "team": "I am Kenough"
+    },
+    {
+      "name": "Tyler Higbee",
+      "pos": 4,
+      "slot": 6,
+      "pts": 0.9,
+      "injuryStatus": "ACTIVE",
+      "injured": false,
+      "externalId": "401873136",
+      "team": "The Ladd Fathers"
+    },
+    {
+      "name": "Trevor Lawrence",
+      "pos": 1,
+      "slot": 7,
+      "pts": 0.0,
+      "injuryStatus": "QUESTIONABLE",
+      "injured": false,
+      "externalId": "401873132",
+      "team": "The Ladd Fathers"
+    },
+    {
+      "name": "Michael Penix Jr.",
+      "pos": 1,
+      "slot": 0,
+      "pts": 0.0,
+      "injuryStatus": "INJURY_RESERVE",
+      "injured": true,
+      "externalId": "401873127",
+      "team": "HOT BOYZ"
+    },
+    {
+      "name": "Jadarian Price",
+      "pos": 2,
+      "slot": 2,
+      "pts": 0.0,
+      "injuryStatus": "INJURY_RESERVE",
+      "injured": true,
+      "externalId": "401873125",
+      "team": "Game of Throws"
+    },
+    {
+      "name": "Tucker Kraft",
+      "pos": 4,
+      "slot": 6,
+      "pts": 0.0,
+      "injuryStatus": "INJURY_RESERVE",
+      "injured": true,
+      "externalId": "401873133",
+      "team": "Game of Throws"
+    }
+  ],
+  "negative_scorers": []
+}
