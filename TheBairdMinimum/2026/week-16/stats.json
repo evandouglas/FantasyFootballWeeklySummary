@@ -1,0 +1,341 @@
+{
+  "league": "The Baird Minimum",
+  "season": 2026,
+  "week": 16,
+  "matchups": [
+    {
+      "winner": "Chuba Chuba Choo Choo",
+      "winner_owner": "Evan",
+      "winner_score": 88.26,
+      "loser": "Brady's Brilliant Team",
+      "loser_owner": "Brady",
+      "loser_score": 79.36,
+      "margin": 8.9,
+      "playoffTierType": "WINNERS_BRACKET"
+    },
+    {
+      "winner": "Johnny Utah",
+      "winner_owner": "Justin",
+      "winner_score": 108.48,
+      "loser": "Auto Draft All Stars",
+      "loser_owner": "Sara",
+      "loser_score": 89.04,
+      "margin": 19.44,
+      "playoffTierType": "WINNERS_BRACKET"
+    },
+    {
+      "winner": "Bilbo Flagons",
+      "winner_owner": "William",
+      "winner_score": 109.6,
+      "loser": "You Underestimate My Bowers",
+      "loser_owner": "Rob",
+      "loser_score": 88.12,
+      "margin": 21.48,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER"
+    },
+    {
+      "winner": "All Gas, No Brake",
+      "winner_owner": "Zack",
+      "winner_score": 106.84,
+      "loser": "Jake's Supreme Team",
+      "loser_owner": "Jake",
+      "loser_score": 94.8,
+      "margin": 12.04,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+      "winner": "Joe's Finest Team",
+      "winner_owner": "Joe",
+      "winner_score": 78.88,
+      "loser": "Schrammel's Mammals",
+      "loser_owner": "Carl",
+      "loser_score": 73.1,
+      "margin": 5.78,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER"
+    },
+    {
+      "winner": "Joe Buck Yourself",
+      "winner_owner": "Riya",
+      "winner_score": 94.22,
+      "loser": "Beth's Best Team",
+      "loser_owner": "Beth",
+      "loser_score": 87.54,
+      "margin": 6.68,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER"
+    }
+  ],
+  "sorted_scores": [
+    {
+      "team": "Bilbo Flagons",
+      "owner": "William",
+      "score": 109.6,
+      "rank": 1
+    },
+    {
+      "team": "Johnny Utah",
+      "owner": "Justin",
+      "score": 108.48,
+      "rank": 2
+    },
+    {
+      "team": "All Gas, No Brake",
+      "owner": "Zack",
+      "score": 106.84,
+      "rank": 3
+    },
+    {
+      "team": "Jake's Supreme Team",
+      "owner": "Jake",
+      "score": 94.8,
+      "rank": 4
+    },
+    {
+      "team": "Joe Buck Yourself",
+      "owner": "Riya",
+      "score": 94.22,
+      "rank": 5
+    },
+    {
+      "team": "Auto Draft All Stars",
+      "owner": "Sara",
+      "score": 89.04,
+      "rank": 6
+    },
+    {
+      "team": "Chuba Chuba Choo Choo",
+      "owner": "Evan",
+      "score": 88.26,
+      "rank": 7
+    },
+    {
+      "team": "You Underestimate My Bowers",
+      "owner": "Rob",
+      "score": 88.12,
+      "rank": 8
+    },
+    {
+      "team": "Beth's Best Team",
+      "owner": "Beth",
+      "score": 87.54,
+      "rank": 9
+    },
+    {
+      "team": "Brady's Brilliant Team",
+      "owner": "Brady",
+      "score": 79.36,
+      "rank": 10
+    },
+    {
+      "team": "Joe's Finest Team",
+      "owner": "Joe",
+      "score": 78.88,
+      "rank": 11
+    },
+    {
+      "team": "Schrammel's Mammals",
+      "owner": "Carl",
+      "score": 73.1,
+      "rank": 12
+    }
+  ],
+  "superlatives": {
+    "biggest_blowout": {
+      "winner": "Bilbo Flagons",
+      "winner_owner": "William",
+      "winner_score": 109.6,
+      "loser": "You Underestimate My Bowers",
+      "loser_owner": "Rob",
+      "loser_score": 88.12,
+      "margin": 21.48,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER"
+    },
+    "closest_game": {
+      "winner": "Joe's Finest Team",
+      "winner_owner": "Joe",
+      "winner_score": 78.88,
+      "loser": "Schrammel's Mammals",
+      "loser_owner": "Carl",
+      "loser_score": 73.1,
+      "margin": 5.78,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER"
+    },
+    "highest_score": {
+      "team": "Bilbo Flagons",
+      "owner": "William",
+      "score": 109.6,
+      "rank": 1
+    },
+    "lowest_score": {
+      "team": "Schrammel's Mammals",
+      "owner": "Carl",
+      "score": 73.1,
+      "rank": 12
+    },
+    "player_of_week": {
+      "name": "Samaje Perine",
+      "pos": "RB",
+      "team": "Bilbo Flagons",
+      "pts": 30.1
+    },
+    "bench_warmer": {
+      "name": "Caleb Douglas",
+      "team": "Johnny Utah",
+      "pts": 22.0
+    }
+  },
+  "lineup_efficiency": {
+    "Joe Buck Yourself": {
+      "actual_points": 94.22,
+      "optimal_points": 111.92,
+      "accuracy_pct": 84.2
+    },
+    "Chuba Chuba Choo Choo": {
+      "actual_points": 88.26,
+      "optimal_points": 109.8,
+      "accuracy_pct": 80.4
+    },
+    "Bilbo Flagons": {
+      "actual_points": 109.6,
+      "optimal_points": 123.8,
+      "accuracy_pct": 88.5
+    },
+    "Schrammel's Mammals": {
+      "actual_points": 73.1,
+      "optimal_points": 87.78,
+      "accuracy_pct": 83.3
+    },
+    "Auto Draft All Stars": {
+      "actual_points": 89.04,
+      "optimal_points": 111.82,
+      "accuracy_pct": 79.6
+    },
+    "You Underestimate My Bowers": {
+      "actual_points": 88.12,
+      "optimal_points": 97.12,
+      "accuracy_pct": 90.7
+    },
+    "Johnny Utah": {
+      "actual_points": 108.48,
+      "optimal_points": 144.48,
+      "accuracy_pct": 75.1
+    },
+    "All Gas, No Brake": {
+      "actual_points": 106.84,
+      "optimal_points": 106.84,
+      "accuracy_pct": 100.0
+    },
+    "Jake's Supreme Team": {
+      "actual_points": 94.8,
+      "optimal_points": 131.8,
+      "accuracy_pct": 71.9
+    },
+    "Brady's Brilliant Team": {
+      "actual_points": 79.36,
+      "optimal_points": 99.86,
+      "accuracy_pct": 79.5
+    },
+    "Joe's Finest Team": {
+      "actual_points": 78.88,
+      "optimal_points": 87.08,
+      "accuracy_pct": 90.6
+    },
+    "Beth's Best Team": {
+      "actual_points": 87.54,
+      "optimal_points": 93.04,
+      "accuracy_pct": 94.1
+    }
+  },
+  "bench_points_by_team": {
+    "Chuba Chuba Choo Choo": 70.7,
+    "Brady's Brilliant Team": 48.8,
+    "Johnny Utah": 60.74,
+    "Auto Draft All Stars": 39.72,
+    "Bilbo Flagons": 34.8,
+    "You Underestimate My Bowers": 42.78,
+    "Jake's Supreme Team": 80.7,
+    "All Gas, No Brake": 22.34,
+    "Joe's Finest Team": 25.04,
+    "Schrammel's Mammals": 29.08,
+    "Beth's Best Team": 39.84,
+    "Joe Buck Yourself": 27.2
+  },
+  "goose_eggs": [
+    {
+      "name": "Rams D/ST",
+      "team": "Brady's Brilliant Team",
+      "pts": 1.0
+    },
+    {
+      "name": "Gunnar Helm",
+      "team": "Brady's Brilliant Team",
+      "pts": 1.2000000000000002
+    },
+    {
+      "name": "Malachi Fields",
+      "team": "Auto Draft All Stars",
+      "pts": 1.4
+    },
+    {
+      "name": "Travis Hunter",
+      "team": "Bilbo Flagons",
+      "pts": 0.0
+    },
+    {
+      "name": "Drew Stevens",
+      "team": "Bilbo Flagons",
+      "pts": 0.0
+    },
+    {
+      "name": "Parker Washington",
+      "team": "You Underestimate My Bowers",
+      "pts": 0.9
+    },
+    {
+      "name": "Chase Brown",
+      "team": "Jake's Supreme Team",
+      "pts": 0.0
+    },
+    {
+      "name": "Tucker Kraft",
+      "team": "All Gas, No Brake",
+      "pts": 0.0
+    },
+    {
+      "name": "Drake London",
+      "team": "Joe's Finest Team",
+      "pts": 0.0
+    },
+    {
+      "name": "Adonai Mitchell",
+      "team": "Schrammel's Mammals",
+      "pts": 0.0
+    },
+    {
+      "name": "Mike Evans",
+      "team": "Joe Buck Yourself",
+      "pts": 0.0
+    },
+    {
+      "name": "Stefon Diggs",
+      "team": "Joe Buck Yourself",
+      "pts": 1.2000000000000002
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "team": "Joe Buck Yourself",
+      "pts": 0.30000000000000004
+    }
+  ],
+  "injury_counts": {
+    "Bilbo Flagons": 2,
+    "All Gas, No Brake": 1,
+    "Chuba Chuba Choo Choo": 1,
+    "Brady's Brilliant Team": 2,
+    "Johnny Utah": 2,
+    "Auto Draft All Stars": 2,
+    "You Underestimate My Bowers": 1,
+    "Joe's Finest Team": 3,
+    "Schrammel's Mammals": 1,
+    "Joe Buck Yourself": 3
+  }
+}
