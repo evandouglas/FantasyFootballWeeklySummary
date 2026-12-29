@@ -625,6 +625,51 @@
         "team": "Game of Throws",
         "score": 53.44
       }
+    },
+    {
+      "week": 16,
+      "matchups": [
+        {
+          "winner": "First and Freestyle",
+          "winner_score": 138.66,
+          "loser": "Jackson\u2019s Jukes",
+          "loser_score": 121.16
+        },
+        {
+          "winner": "InstantRiyaPlay",
+          "winner_score": 138.4,
+          "loser": "Packlog Bearslayers",
+          "loser_score": 94.5
+        },
+        {
+          "winner": "I am Kenough",
+          "winner_score": 124.74,
+          "loser": "Hurricane Ditka",
+          "loser_score": 88.32
+        },
+        {
+          "winner": "Green Egbukas and Hampton",
+          "winner_score": 116.38,
+          "loser": "The Maddy Efffect ",
+          "loser_score": 69.02
+        },
+        {
+          "winner": "HOT BOYZ",
+          "winner_score": 80.94,
+          "loser": "DEFENSE DADDIES",
+          "loser_score": 51.54
+        },
+        {
+          "winner": "The Ladd Fathers",
+          "winner_score": 82.92,
+          "loser": "Game of Throws",
+          "loser_score": 44.66
+        }
+      ],
+      "lowest_scorer": {
+        "team": "Game of Throws",
+        "score": 44.66
+      }
     }
   ]
 }
